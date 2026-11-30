@@ -1,6 +1,77 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "generated_at": "2026-11-30T13:20:20Z",
+      "author": "claude",
+      "summary": "Featured setup: AMD; 8 ticker(s) near their trigger level.",
+      "featured": {
+        "ticker": "AMD",
+        "tier": "high",
+        "trades": 42,
+        "win_rate": 42.857142857142854,
+        "total_return_pct": 17.431273772231005
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 9,
+        "win_rate": 77.77777777777779,
+        "total_return_pct": 16.14071965283098
+      },
+      "watch_highlights": [
+        {
+          "ticker": "AVGO",
+          "tier": "high",
+          "distance_pct": 0.25,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.3,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.38,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.53,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.61,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 1.08,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": 1.14,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "medium",
+          "distance_pct": 1.41,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "AMD (high tier) has the best backtested edge in the watchlist right now, with a +17.4% backtested return over 42 trades and a 42.9% win rate, followed by INFY (medium tier, +16.1% over 9 trades). 8 tickers are within 1.5% of their trigger level today (AVGO, TSLA, ORCL, AMD, PLTR, CRM, NFLX, AMZN), closest being AVGO (high tier) at 0.25% away. High-tier setups dominate today's watch list (6 of 8). This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-11-27",
       "generated_at": "2026-11-27T13:18:48Z",
       "author": "claude",

@@ -1,6 +1,59 @@
 {
   "entries": [
     {
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T13:18:29Z",
+      "author": "claude",
+      "summary": "Featured setup: AMD; 5 ticker(s) near their trigger level.",
+      "featured": {
+        "ticker": "AMD",
+        "tier": "high",
+        "trades": 43,
+        "win_rate": 44.18604651162791,
+        "total_return_pct": 18.194450426765833
+      },
+      "runner_up": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 13,
+        "win_rate": 61.53846153846154,
+        "total_return_pct": 17.214602469470968
+      },
+      "watch_highlights": [
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": 0.04,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "medium",
+          "distance_pct": -0.05,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.62,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.79,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 1.19,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "AMD (high tier) has the best backtested edge in the watchlist right now, with a +18.2% backtested return over 43 trades and a 44.2% win rate, followed by NVDA (medium tier, +17.2% over 13 trades). 5 tickers are within 1.5% of their trigger level today (NFLX, AMZN, INTC, TSLA, ORCL), closest being NFLX (medium tier) at 0.04% away. High-tier setups make up 3 of the 5 near-trigger tickers today. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-11-30",
       "generated_at": "2026-11-30T13:20:20Z",
       "author": "claude",

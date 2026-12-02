@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T13:17:28Z",
+  "updated_at": "2026-12-02T13:14:15Z",
   "starting_capital_inr": 80000,
   "note": "This is a repo-published ledger (same pattern as results.json and daily_notes.json), not local browser state.",
   "strategies": {
     "featured": {
       "label": "Featured Setup Only",
-      "description": "Only the ticker currently ranked #1 by Featured Setup (highest backtested return among tickers with ≥5 trades) is allowed.",
+      "description": "Only the ticker currently ranked #1 by Featured Setup (highest backtested return among tickers with \u22655 trades) is allowed.",
       "positions": [
         {
           "id": "fb4f86ac-82c8-47a1-a2b2-c69d624c50ef",
@@ -29,7 +29,7 @@
     },
     "diversified": {
       "label": "Diversified",
-      "description": "One position per volatility tier (High/Medium/Low), each the best-backtested ticker in that tier among those with ≥5 trades, equal-weighted. Forced one-per-tier even when a tier's best is weak — that's the point of testing diversification as a discipline rather than cherry-picking.",
+      "description": "One position per volatility tier (High/Medium/Low), each the best-backtested ticker in that tier among those with \u22655 trades, equal-weighted. Forced one-per-tier even when a tier's best is weak \u2014 that's the point of testing diversification as a discipline rather than cherry-picking.",
       "positions": [
         {
           "id": "919d277a-e73a-4bc8-9a96-a2e5cbb6e089",
@@ -707,7 +707,7 @@
           "id": "5cb5c8ab-8af3-4847-94c5-1d73d1fb24ad",
           "ticker": "ORCL",
           "tier": "medium",
-          "status": "open",
+          "status": "closed",
           "openDate": "2026-11-26T13:15:47.000Z",
           "entryPriceUsd": 103.87999725341797,
           "fxRateAtOpen": 92.22,
@@ -718,7 +718,28 @@
           "targetPriceUsd": 117.49998901367186,
           "tierRule": "medium",
           "stopFrac": 0.44,
-          "targetMult": 3
+          "targetMult": 3,
+          "closeDate": "2026-12-02T13:14:15Z",
+          "exitPriceUsd": 109.2300033569336,
+          "fxRateAtClose": 92.98,
+          "realizedPnlInr": 3257.4287364871197
+        },
+        {
+          "id": "499360df-77b8-4014-80b1-3e3c3c40be53",
+          "ticker": "AVGO",
+          "tier": "high",
+          "status": "open",
+          "openDate": "2026-12-02T13:14:15Z",
+          "entryPriceUsd": 341.8599853515625,
+          "fxRateAtOpen": 92.98,
+          "allocatedInr": 57396.867698615926,
+          "shares": 1.8057198861520112,
+          "reason": "Discover search best-ever (out-of-sample validated): AVGO high, stop 0.39 / target 2.9x, train 23 trades +0.35%, test 12 trades +36.27%, found 2026-12-02.",
+          "stopPriceUsd": 337.5621853515625,
+          "targetPriceUsd": 354.3236053515625,
+          "tierRule": "high",
+          "stopFrac": 0.39,
+          "targetMult": 2.9
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:51:49.000Z",
+  "updated_at": "2026-12-04T03:51:28.000Z",
   "starting_capital_inr": 80000,
   "note": "India (Nifty 100) paper-trading ledger. Same repo-published-JSON pattern as portfolios.json, but no FX conversion anywhere -- prices are already INR, real NSE data, tradeable via a normal Indian demat account (unlike the US watchlist's LRS-constrained situation). Checked hourly during NSE market hours (9:15 AM-3:30 PM IST) by a scheduled routine, not continuously -- see CLAUDE.md's India module section for why hourly is the achievable ceiling, not a design choice.",
   "strategies": {
@@ -139,14 +139,17 @@
           "tierRule": "high",
           "stopFrac": 0.55,
           "targetMult": 2.9,
-          "status": "open",
+          "status": "closed",
           "openDate": "2026-11-30T03:51:49.000Z",
           "entryPriceInr": 1424.0999755859375,
           "allocatedInr": 81486.07730590121,
           "shares": 57.219351662704895,
           "stopPriceInr": 1378.6699755859374,
           "targetPriceInr": 1555.8469755859378,
-          "reason": "Discovered-best (out-of-sample validated): HCLTECH.NS high, stop 0.55/target 2.9x, train 25t +27.29%, test 13t +42.51%, found 2026-11-30. Prior discovered_in position (HCLTECH.NS high, stop 0.49/target 2.9x) hit its target on 2026-11-27 (+INR5787.14 realized) and best_ever moved to a different combo (stopFrac 0.49->0.55), so this is a fresh open on the new combo, not a reopen. Entry price from results_in.json last_close (live_price_in.json showed HCLTECH.NS but was stale -- fetched 2026-11-27, not today). News check: WebSearch for 'HCL Technologies share news today' returned no results dated today, only stale live-blog/price-history items from 2025 and earlier 2026; no trading halt, fraud/regulatory investigation, auditor resignation, or delisting signal found."
+          "reason": "Discovered-best (out-of-sample validated): HCLTECH.NS high, stop 0.55/target 2.9x, train 25t +27.29%, test 13t +42.51%, found 2026-11-30. Prior discovered_in position (HCLTECH.NS high, stop 0.49/target 2.9x) hit its target on 2026-11-27 (+INR5787.14 realized) and best_ever moved to a different combo (stopFrac 0.49->0.55), so this is a fresh open on the new combo, not a reopen. Entry price from results_in.json last_close (live_price_in.json showed HCLTECH.NS but was stale -- fetched 2026-11-27, not today). News check: WebSearch for 'HCL Technologies share news today' returned no results dated today, only stale live-blog/price-history items from 2025 and earlier 2026; no trading halt, fraud/regulatory investigation, auditor resignation, or delisting signal found.",
+          "closeDate": "2026-12-04T03:51:28.000Z",
+          "exitPriceInr": 1378.5,
+          "realizedPnlInr": -2609.2010388625204
         }
       ]
     }

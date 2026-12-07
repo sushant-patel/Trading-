@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:14:03Z",
+  "updated_at": "2026-12-07T13:15:18Z",
   "starting_capital_inr": 80000,
   "note": "This is a repo-published ledger (same pattern as results.json and daily_notes.json), not local browser state.",
   "strategies": {
@@ -749,7 +749,7 @@
           "id": "2d9dbb57-6a86-47a4-8f0e-539d2e3f4bfb",
           "ticker": "AVGO",
           "tier": "high",
-          "status": "open",
+          "status": "closed",
           "openDate": "2026-12-03T13:17:23Z",
           "entryPriceUsd": 341.8599853515625,
           "fxRateAtOpen": 92.98,
@@ -758,6 +758,27 @@
           "reason": "Discover search best-ever (out-of-sample validated): AVGO high, stop 0.48 / target 2.8x, train 23 trades +0.98%, test 12 trades +38.21%, found 2026-12-03.",
           "stopPriceUsd": 336.5703853515625,
           "targetPriceUsd": 356.6708653515625,
+          "tierRule": "high",
+          "stopFrac": 0.48,
+          "targetMult": 2.8,
+          "closeDate": "2026-12-07T13:15:05Z",
+          "exitPriceUsd": 317.17999267578125,
+          "fxRateAtClose": 92.96,
+          "realizedPnlInr": -4155.122742855201
+        },
+        {
+          "id": "5d7f6e0d-1def-4f1e-bb8f-8ea4608bc6ec",
+          "ticker": "AVGO",
+          "tier": "high",
+          "status": "open",
+          "openDate": "2026-12-07T13:15:18Z",
+          "entryPriceUsd": 317.17999267578125,
+          "fxRateAtOpen": 92.96,
+          "allocatedInr": 53241.744955760725,
+          "shares": 1.8057198861520112,
+          "reason": "Discover search best-ever (out-of-sample validated): AVGO high, stop 0.48 / target 2.8x, train 23 trades +0.98%, test 12 trades +38.21%, found 2026-12-03.",
+          "stopPriceUsd": 309.44272867578127,
+          "targetPriceUsd": 338.8443318757812,
           "tierRule": "high",
           "stopFrac": 0.48,
           "targetMult": 2.8

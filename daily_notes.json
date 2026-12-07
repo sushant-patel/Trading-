@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T13:15:55Z",
+      "author": "claude",
+      "summary": "Featured setup: AMD; 4 ticker(s) near their trigger level.",
+      "featured": {
+        "ticker": "AMD",
+        "tier": "high",
+        "trades": 43,
+        "win_rate": 44.18604651162791,
+        "total_return_pct": 22.734773243084867
+      },
+      "runner_up": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 12,
+        "win_rate": 66.66666666666666,
+        "total_return_pct": 19.149178629004314
+      },
+      "watch_highlights": [
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": -0.04,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -0.74,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "META",
+          "tier": "medium",
+          "distance_pct": -0.81,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "MSFT",
+          "tier": "low",
+          "distance_pct": -0.84,
+          "desc": "dip below the 10-day low, then close back above it"
+        }
+      ],
+      "notes": "AMD (high tier) currently has the best backtested edge in the watchlist, at +22.7% total return over 43 trades (44.2% win rate), with NVDA (medium tier) as runner-up at +19.1% over 12 trades (66.7% win rate). 4 ticker(s) are within 1.5% of their trigger level today, closest being GOOGL (medium tier) at -0.04% away. None of today's near-trigger tickers are high tier — 2 medium, 2 low. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-04",
       "generated_at": "2026-12-04T13:15:33Z",
       "author": "claude",

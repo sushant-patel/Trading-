@@ -1,6 +1,65 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T13:15:50Z",
+      "author": "claude",
+      "summary": "Featured setup: AMD; 6 ticker(s) near their trigger level.",
+      "featured": {
+        "ticker": "AMD",
+        "tier": "high",
+        "trades": 43,
+        "win_rate": 44.18604651162791,
+        "total_return_pct": 22.734773243084867
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 21.62359228621095
+      },
+      "watch_highlights": [
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.3,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -0.39,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.77,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": -0.88,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.95,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 1.01,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "AMD (high tier) currently has the best backtested edge in the watchlist, at +22.7% total return over 43 trades (44.2% win rate), with INFY (medium tier) as runner-up at +21.6% over 10 trades (80.0% win rate). 6 tickers are within 1.5% of their trigger level today, closest being ORCL (high tier) at 0.30% away. Today's near-trigger list is notably concentrated in the high tier — 4 of the 6 (ORCL, AMD, TSLA, INTC) — versus just one medium (GOOGL) and one low (BAC). This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-07",
       "generated_at": "2026-12-07T13:15:55Z",
       "author": "claude",

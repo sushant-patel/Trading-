@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09T13:16:25Z",
+      "author": "claude",
+      "summary": "AMD leads the backtest at +22.7% over 43 trades; 7 ticker(s) are within 1.5% of their trigger level.",
+      "featured": {
+        "ticker": "AMD",
+        "tier": "high",
+        "trades": 43,
+        "win_rate": 44.18604651162791,
+        "total_return_pct": 22.734773243084867
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 21.62359228621095
+      },
+      "watch_highlights": [
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": 0.18,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "medium",
+          "distance_pct": -0.23,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.5,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.82,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -1.25,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": 1.28,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 1.4,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "AMD (high tier) has the best backtested edge today at +22.7% total return over 43 trades (44.2% win rate). INFY (medium tier) is the runner-up at +21.6% over 10 trades. 7 ticker(s) are within 1.5% of their trigger level (3 medium, 3 high, 1 low), closest being GOOGL at +0.18% (medium tier). This is not investment advice -- it's a mechanical readout of the backtest and trigger levels, nothing more."
+    },
+    {
       "date": "2026-12-08",
       "generated_at": "2026-12-08T13:15:50Z",
       "author": "claude",

@@ -1,6 +1,77 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T13:15:50Z",
+      "author": "claude",
+      "summary": "AMD leads the backtest at +22.7% over 44 trades; 8 ticker(s) are within 1.5% of their trigger level.",
+      "featured": {
+        "ticker": "AMD",
+        "tier": "high",
+        "trades": 44,
+        "win_rate": 43.18181818181818,
+        "total_return_pct": 22.734773243084867
+      },
+      "runner_up": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 12,
+        "win_rate": 66.66666666666666,
+        "total_return_pct": 19.149178629004314
+      },
+      "watch_highlights": [
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.1,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.1,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": 0.19,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "medium",
+          "distance_pct": 0.24,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.5,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": 0.81,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -1.06,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 1.39,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "AMD (high tier) has the best backtested edge today at +22.7% total return over 44 trades (43.2% win rate). NVDA (medium tier) is the runner-up at +19.1% over 12 trades. 8 ticker(s) are within 1.5% of their trigger level (4 high, 3 medium, 1 low), closest being AMD at +0.10% (high tier). This is not investment advice -- it's a readout of the backtest and trigger levels, nothing more."
+    },
+    {
       "date": "2026-12-09",
       "generated_at": "2026-12-09T13:16:25Z",
       "author": "claude",

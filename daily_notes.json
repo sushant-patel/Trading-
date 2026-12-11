@@ -1,6 +1,59 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T13:16:11Z",
+      "author": "claude",
+      "summary": "NVDA remains the top backtested setup (+19.15% over 12 trades) while five tickers -- mostly low-tier -- sit within 1.5% of their trigger levels.",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 12,
+        "win_rate": 66.66666666666666,
+        "total_return_pct": 19.149178629004314
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 11,
+        "win_rate": 72.72727272727273,
+        "total_return_pct": 18.935418497351712
+      },
+      "watch_highlights": [
+        {
+          "ticker": "JPM",
+          "tier": "low",
+          "distance_pct": -0.05,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -0.15,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "AAPL",
+          "tier": "low",
+          "distance_pct": -0.16,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": -0.27,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AVGO",
+          "tier": "medium",
+          "distance_pct": 1.47,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "NVDA holds the best backtested edge in the watchlist at +19.15% over 12 trades (66.67% win rate), with INFY close behind at +18.94% over 11 trades (72.73% win rate) -- both medium tier. Five tickers sit within 1.5% of their trigger level today, and three of them (JPM, BAC, AAPL) are low-tier names clustered near their 10-day lows rather than breakout setups, while NFLX and AVGO (both medium tier) sit just below and just above their 20-day average respectively. This is a readout of the backtest and today's trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-10",
       "generated_at": "2026-12-10T13:15:50Z",
       "author": "claude",

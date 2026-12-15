@@ -1,6 +1,65 @@
 {
   "entries": [
     {
+      "date": "2026-12-15",
+      "generated_at": "2026-12-15T13:16:24Z",
+      "author": "claude",
+      "summary": "NVDA leads the backtest with +25.42% return; 6 tickers sit within 1.5% of their trigger level.",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 25.42
+      },
+      "runner_up": {
+        "ticker": "GOOGL",
+        "tier": "medium",
+        "trades": 17,
+        "win_rate": 58.82,
+        "total_return_pct": 19.87
+      },
+      "watch_highlights": [
+        {
+          "ticker": "INFY",
+          "tier": "medium",
+          "distance_pct": 0.12,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -0.14,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": 0.4,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AAPL",
+          "tier": "low",
+          "distance_pct": -0.42,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "JPM",
+          "tier": "low",
+          "distance_pct": -0.42,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "medium",
+          "distance_pct": 1.05,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "NVDA (medium tier) has the strongest backtested edge today at +25.42% total return over 10 trades (80.00% win rate), with GOOGL (medium tier, +19.87% over 17 trades) close behind. 6 ticker(s) are within 1.5% of their trigger level (3 medium-tier, 3 low-tier); closest is INFY at +0.12% (pull back to ~20-day average, then close above it). This is a readout of the backtest and trigger levels only \u2014 not investment advice."
+    },
+    {
       "date": "2026-12-14",
       "generated_at": "2026-12-14T13:16:08Z",
       "author": "claude",

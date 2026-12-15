@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:14:49Z",
+  "updated_at": "2026-12-15T13:14:13Z",
   "starting_capital_inr": 80000,
   "note": "This is a repo-published ledger (same pattern as results.json and daily_notes.json), not local browser state.",
   "strategies": {

@@ -1,6 +1,65 @@
 {
   "entries": [
     {
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T13:15:52.327730+00:00",
+      "author": "claude",
+      "summary": "NVDA (medium tier) holds the top backtested edge at +25.42% return over 10 trades, with 6 tickers sitting within 1.5% of their trigger levels today.",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 25.42
+      },
+      "runner_up": {
+        "ticker": "GOOGL",
+        "tier": "medium",
+        "trades": 19,
+        "win_rate": 57.89,
+        "total_return_pct": 22.41
+      },
+      "watch_highlights": [
+        {
+          "ticker": "INFY",
+          "tier": "medium",
+          "distance_pct": 0.12,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "BAC",
+          "tier": "low",
+          "distance_pct": -0.14,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": 0.4,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AAPL",
+          "tier": "low",
+          "distance_pct": -0.42,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "JPM",
+          "tier": "low",
+          "distance_pct": -0.42,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "medium",
+          "distance_pct": 1.05,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "NVDA shows the strongest backtested edge in today's data, with a 25.42% total return across 10 trades and an 80.0% win rate; the runner-up is GOOGL at 22.41% return, on a larger sample of 19 trades. Six tickers are within 1.5% of their trigger levels today, led by INFY (medium tier) at 0.12% away and BAC (low tier) at 0.14% away. Notably, none of today's watch highlights are high-tier breakout setups \u2014 they split evenly between medium-tier pullback plays (INFY, NFLX, AMZN) and low-tier dip-buys (BAC, AAPL, JPM). This is a readout of the backtest and today's mechanical trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-15",
       "generated_at": "2026-12-15T13:16:24Z",
       "author": "claude",

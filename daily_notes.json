@@ -1,6 +1,59 @@
 {
   "entries": [
     {
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17T13:11:00.586910+00:00",
+      "author": "claude",
+      "summary": "NVDA (medium tier) leads the backtest at +25.42% over 10 trades; 5 ticker(s) are within 1.5% of their trigger level today.",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 25.423060006210772
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 21.930490438304393
+      },
+      "watch_highlights": [
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": -0.11,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.59,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "AAPL",
+          "tier": "low",
+          "distance_pct": -1.03,
+          "desc": "dip below the 10-day low, then close back above it"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 1.32,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "JPM",
+          "tier": "low",
+          "distance_pct": -1.34,
+          "desc": "dip below the 10-day low, then close back above it"
+        }
+      ],
+      "notes": "NVDA (medium tier) holds the best backtested edge today at +25.42% total return over 10 trades (80.00% win rate), with INFY (medium tier) as runner-up at +21.93% over 10 trades. 5 ticker(s) are within 1.5% of their trigger level today, closest being NFLX (medium tier) at -0.11%. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-16",
       "generated_at": "2026-12-16T13:15:52.327730+00:00",
       "author": "claude",

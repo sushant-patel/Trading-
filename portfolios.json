@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:13:27.000Z",
+  "updated_at": "2026-12-18T13:14:04.369Z",
   "starting_capital_inr": 80000,
   "note": "This is a repo-published ledger (same pattern as results.json and daily_notes.json), not local browser state.",
   "strategies": {
@@ -815,7 +815,7 @@
           "tierRule": "high",
           "stopFrac": 0.54,
           "targetMult": 2.4,
-          "status": "open",
+          "status": "closed",
           "openDate": "2026-12-16T13:14:46.257Z",
           "entryPriceUsd": 348.1199951171875,
           "fxRateAtOpen": 91.92,
@@ -823,7 +823,28 @@
           "shares": 1.8057198861520112,
           "stopPriceUsd": 338.3459951171875,
           "targetPriceUsd": 371.5775951171875,
-          "reason": "Discover search best-ever (out-of-sample validated): AVGO high, stop 0.54 / target 2.4x, train 22 trades -2.26%, test 17 trades +44.92%, found 2026-12-16."
+          "reason": "Discover search best-ever (out-of-sample validated): AVGO high, stop 0.54 / target 2.4x, train 22 trades -2.26%, test 17 trades +44.92%, found 2026-12-16.",
+          "closeDate": "2026-12-18T13:13:51.951Z",
+          "exitPriceUsd": 383.4200134277344,
+          "fxRateAtClose": 92.283,
+          "realizedPnlInr": 6110.482327433034
+        },
+        {
+          "id": "9321d162-5f2e-4085-9c1f-cfb9eb2bb8c4",
+          "ticker": "AVGO",
+          "tier": "high",
+          "tierRule": "high",
+          "stopFrac": 0.55,
+          "targetMult": 2.4,
+          "status": "open",
+          "openDate": "2026-12-18T13:14:04.369Z",
+          "entryPriceUsd": 383.4200134277344,
+          "fxRateAtOpen": 92.283,
+          "allocatedInr": 63892.05596301969,
+          "shares": 1.8057198861520114,
+          "stopPriceUsd": 374.6418484277344,
+          "targetPriceUsd": 404.48760942773436,
+          "reason": "Discover search best-ever (out-of-sample validated): AVGO high, stop 0.55 / target 2.4x, train 21 trades -7.47%, test 19 trades +58.92%, found 2026-12-18."
         }
       ]
     }

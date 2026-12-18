@@ -1,6 +1,77 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T13:11:02.112456+00:00",
+      "author": "claude",
+      "summary": "NVDA (medium tier) remains the backtest leader at +25.42% over 10 trades; today's 8 trigger-level watch highlight(s) skew toward the high tier (6 of 8).",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 25.423060006210772
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 21.930490438304393
+      },
+      "watch_highlights": [
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.02,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.04,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.16,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.21,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 0.29,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": 0.4,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 1.05,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": -1.17,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "NVDA (medium tier) holds the best backtested edge at +25.42% total return over 10 trades (80.00% win rate), with INFY (medium tier) as runner-up at +21.93% over 10 trades. 8 ticker(s) are within 1.5% of their trigger level today, with a notable concentration in the high tier (AMD, PLTR, INTC, ORCL, CRM, TSLA) meaning most of today's closest setups hinge on closing above today's high rather than a medium/low pullback pattern. The closest is AMD (high tier) at +0.02%. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-17",
       "generated_at": "2026-12-17T13:11:00.586910+00:00",
       "author": "claude",

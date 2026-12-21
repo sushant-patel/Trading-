@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "date": "2026-12-21",
+      "generated_at": "2026-12-21T13:11:16+00:00",
+      "author": "claude",
+      "summary": "NVDA (medium tier) remains the backtest leader at +25.42% over 11 trades; today's 7 trigger-level watch highlight(s) skew toward the high tier (5 of 7).",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 11,
+        "win_rate": 72.72727272727273,
+        "total_return_pct": 25.423052202751716
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 70.0,
+        "total_return_pct": 18.991501642208206
+      },
+      "watch_highlights": [
+        {
+          "ticker": "NVDA",
+          "tier": "medium",
+          "distance_pct": -0.02,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.16,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.56,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.74,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.98,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": -1.06,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 1.21,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "NVDA (medium tier) holds the best backtested edge at +25.42% total return over 11 trades (72.73% win rate), with INFY (medium tier) as runner-up at +18.99% over 10 trades. 7 ticker(s) are within 1.5% of their trigger level today, concentrated in the high tier (INTC, AMD, TSLA, PLTR, ORCL) \u2014 meaning most of today's closest setups hinge on closing above today's high rather than a medium/low pullback pattern. The closest is NVDA (medium tier) at -0.02%. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-18",
       "generated_at": "2026-12-18T13:11:02.112456+00:00",
       "author": "claude",

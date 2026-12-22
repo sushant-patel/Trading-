@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22T13:11:46.421170+00:00",
+      "author": "claude",
+      "summary": "GOOGL (medium tier, 19 trades) took over as Featured Setup at +25.21% total return, with AVGO (+22.10%, 41 trades) as runner-up; 4 tickers are within 1.5% of their trigger level.",
+      "featured": {
+        "ticker": "GOOGL",
+        "tier": "medium",
+        "trades": 19,
+        "win_rate": 57.89473684210527,
+        "total_return_pct": 25.213900182729574
+      },
+      "runner_up": {
+        "ticker": "AVGO",
+        "tier": "high",
+        "trades": 41,
+        "win_rate": 43.90243902439025,
+        "total_return_pct": 22.099807079644492
+      },
+      "watch_highlights": [
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.19,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "MSFT",
+          "tier": "medium",
+          "distance_pct": 0.55,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "AVGO",
+          "tier": "high",
+          "distance_pct": 0.8,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "NVDA",
+          "tier": "medium",
+          "distance_pct": -0.94,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "GOOGL (medium tier, 19 trades) holds the best backtested edge in the current watchlist at +25.21% total return with a 57.89% win rate, with AVGO (high tier, 41 trades, +22.10%) close behind on a much larger sample size. Four tickers sit within 1.5% of their trigger level today: INTC and AVGO (high tier, need a close above today's high) and MSFT and NVDA (medium tier, watching the ~20-day average), an even split between the two tiers with no low-tier ticker close to triggering. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-21",
       "generated_at": "2026-12-21T13:11:16+00:00",
       "author": "claude",

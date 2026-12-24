@@ -1,6 +1,77 @@
 {
   "entries": [
     {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T13:11:14.987200Z",
+      "author": "claude",
+      "summary": "GOOGL (medium tier, 19 trades) remains the Featured Setup at +25.21% total return, with INFY now the runner-up at +20.75% (9 trades, 77.78% win rate); 8 tickers are within 1.5% of their trigger level, six of them high-tier.",
+      "featured": {
+        "ticker": "GOOGL",
+        "tier": "medium",
+        "trades": 19,
+        "win_rate": 57.89473684210527,
+        "total_return_pct": 25.21390018272956
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 9,
+        "win_rate": 77.77777777777779,
+        "total_return_pct": 20.75402098441354
+      },
+      "watch_highlights": [
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.05,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "MSFT",
+          "tier": "medium",
+          "distance_pct": 0.11,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "NVDA",
+          "tier": "medium",
+          "distance_pct": -0.13,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.15,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.22,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.29,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 0.49,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.5,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "GOOGL (medium tier, 19 trades) still holds the best backtested edge in the current watchlist at +25.21% total return with a 57.89% win rate, with INFY (medium tier, 9 trades, +20.75%, 77.78% win rate) as runner-up. Eight tickers are within 1.5% of their trigger level today \u2014 INTC, MSFT, NVDA, ORCL, TSLA, AMD, CRM, and PLTR \u2014 a mix of 6 high-tier and 2 medium-tier setups, with INTC closest at just 0.05% away. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T13:21:07.541085+00:00",
       "author": "claude",

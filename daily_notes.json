@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T13:11:19.813Z",
+      "author": "claude",
+      "summary": "INFY (medium tier, 10 trades) is the new Featured Setup at +24.21% total return, overtaking GOOGL (now runner-up at +21.43%, 18 trades); 4 tickers are within 1.5% of their trigger level, all of them high-tier.",
+      "featured": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 24.20941329201354
+      },
+      "runner_up": {
+        "ticker": "GOOGL",
+        "tier": "medium",
+        "trades": 18,
+        "win_rate": 55.55555555555556,
+        "total_return_pct": 21.430502418188297
+      },
+      "watch_highlights": [
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 0.23,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.64,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.67,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 1.5,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "INFY (medium tier) now holds the best backtested edge in the watchlist at +24.21% total return with an 80.00% win rate across 10 trades, ahead of GOOGL (medium tier, 18 trades, +21.43%, 55.56% win rate). 4 tickers are within 1.5% of their trigger level today \u2014 CRM, ORCL, PLTR, TSLA \u2014 and all of them are high-tier breakout setups needing a close above today's high, with CRM closest at just 0.23% away; notably, no medium- or low-tier tickers are close enough to flag tonight. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-24",
       "generated_at": "2026-12-24T13:11:14.987200Z",
       "author": "claude",

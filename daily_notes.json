@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28T13:12:04.027Z",
+      "author": "claude",
+      "summary": "Featured Setup and runner-up are unchanged from Friday (INFY +24.21% over 10 trades, GOOGL +21.43% over 18 trades), but TSLA dropped out of the watch highlights as its distance to trigger edged just past 1.5%, leaving three high-tier names in range.",
+      "featured": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 24.20941329201354
+      },
+      "runner_up": {
+        "ticker": "GOOGL",
+        "tier": "medium",
+        "trades": 18,
+        "win_rate": 55.55555555555556,
+        "total_return_pct": 21.43050241818831
+      },
+      "watch_highlights": [
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 0.23,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.64,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.67,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "INFY (medium tier) holds the Featured Setup spot with a backtested total return of +24.21% across 10 trades, edging out GOOGL (medium tier, 18 trades, +21.43%) as runner-up. Three tickers sit within 1.5% of their trigger level \u2014 CRM (+0.23%), ORCL (+0.64%), and PLTR (+0.67%) \u2014 all three in the high tier, where the trigger is simply a close above today's high. These levels are computed from Friday's (2026-12-25) closing data, the most recent session published before today's pipeline run. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-25",
       "generated_at": "2026-12-25T13:11:19.813Z",
       "author": "claude",

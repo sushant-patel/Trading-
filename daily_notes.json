@@ -1,6 +1,65 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T13:10:53.000Z",
+      "author": "claude",
+      "summary": "NVDA overtakes INFY for the Featured Setup spot (+23.93% over 13 trades vs. INFY's +21.34% over 10), and the watch list widened to six high-tier tickers all within 1.5% of their trigger level.",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 13,
+        "win_rate": 76.92307692307693,
+        "total_return_pct": 23.929887947774226
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 21.33902958971188
+      },
+      "watch_highlights": [
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 0.02,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "high",
+          "distance_pct": 0.12,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 0.4,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 0.5,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 0.51,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 1.4,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "NVDA (medium tier) overtakes INFY for the Featured Setup spot today, with a backtested total return of +23.93% across 13 trades and a 76.92% win rate; INFY (medium tier, 10 trades, 80% win rate, +21.34%) is now runner-up. Six tickers sit within 1.5% of their trigger level \u2014 CRM (+0.02%), ORCL (+0.12%), PLTR (+0.40%), AMD (+0.50%), INTC (+0.51%), and TSLA (+1.40%) \u2014 and all six are high tier, where the trigger is simply a close above today's high, a notably one-sided concentration compared to yesterday's three. These levels are computed from the most recent session in results.json (2026-12-28). This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-28",
       "generated_at": "2026-12-28T13:12:04.027Z",
       "author": "claude",

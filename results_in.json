@@ -1,26 +1,19 @@
 {
-  "generated_at": "2026-12-29T09:08:22.303859+00:00",
+  "generated_at": "2026-12-30T09:00:02.968889+00:00",
   "period": "6mo",
   "market": "NSE",
   "currency": "INR",
   "tickers": [
     {
       "ticker": "ABB.NS",
-      "avg_range_pct": 2.682466782466767,
+      "avg_range_pct": 2.6598680835046378,
       "tier": "medium",
-      "last_close": 7611.5,
-      "last_change_pct": 0.814569536423841,
-      "trades": 14,
-      "win_rate": 50.0,
-      "total_return_pct": -1.5616827940441815,
+      "last_close": 7548.0,
+      "last_change_pct": -1.1135857461024499,
+      "trades": 16,
+      "win_rate": 43.75,
+      "total_return_pct": -3.9836612907190165,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 6918.5518,
-          "high": 7183.4335,
-          "low": 6806.3725,
-          "close": 7045.0625
-        },
         {
           "date": "2026-06-30",
           "open": 6987.7376,
@@ -894,27 +887,27 @@
           "open": 7550.0,
           "high": 7665.0,
           "low": 7505.5,
-          "close": 7611.5
+          "close": 7633.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7640.0,
+          "high": 7661.5,
+          "low": 7472.0,
+          "close": 7548.0
         }
       ]
     },
     {
       "ticker": "ADANIENSOL.NS",
-      "avg_range_pct": 3.4217531306904685,
+      "avg_range_pct": 3.4374862144333003,
       "tier": "medium",
-      "last_close": 1248.800048828125,
-      "last_change_pct": -0.07200947258629073,
-      "trades": 6,
-      "win_rate": 50.0,
-      "total_return_pct": 9.048783880153847,
+      "last_close": 1212.699951171875,
+      "last_change_pct": -3.639256958929281,
+      "trades": 5,
+      "win_rate": 40.0,
+      "total_return_pct": 3.459793862560727,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1505.0,
-          "high": 1505.0,
-          "low": 1465.0,
-          "close": 1486.4
-        },
         {
           "date": "2026-06-30",
           "open": 1494.0,
@@ -1788,27 +1781,27 @@
           "open": 1245.0,
           "high": 1267.5,
           "low": 1237.4,
-          "close": 1248.8
+          "close": 1258.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1255.0,
+          "high": 1267.5,
+          "low": 1210.6,
+          "close": 1212.7
         }
       ]
     },
     {
       "ticker": "ADANIENT.NS",
-      "avg_range_pct": 2.6250604140107816,
+      "avg_range_pct": 2.6332158368709235,
       "tier": "medium",
-      "last_close": 2244.0,
-      "last_change_pct": -0.8614976805831678,
-      "trades": 13,
-      "win_rate": 23.076923076923077,
-      "total_return_pct": -26.611247327563987,
+      "last_close": 2213.300048828125,
+      "last_change_pct": -1.892728332086658,
+      "trades": 14,
+      "win_rate": 21.428571428571427,
+      "total_return_pct": -24.30602451395268,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3020.0,
-          "high": 3020.0,
-          "low": 2955.0,
-          "close": 2962.5
-        },
         {
           "date": "2026-06-30",
           "open": 2980.0,
@@ -2682,27 +2675,27 @@
           "open": 2263.5,
           "high": 2275.0,
           "low": 2237.8999,
-          "close": 2244.0
+          "close": 2256.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2261.5,
+          "high": 2278.0,
+          "low": 2206.5,
+          "close": 2213.3
         }
       ]
     },
     {
       "ticker": "ADANIGREEN.NS",
-      "avg_range_pct": 3.188925217268436,
+      "avg_range_pct": 3.1959919361610303,
       "tier": "medium",
-      "last_close": 1059.800048828125,
-      "last_change_pct": -0.48825832599765256,
+      "last_close": 1040.199951171875,
+      "last_change_pct": -2.4202672446646343,
       "trades": 13,
       "win_rate": 38.46153846153847,
-      "total_return_pct": 0.3996849425496576,
+      "total_return_pct": -1.6339672157438505,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1506.9,
-          "high": 1518.2,
-          "low": 1469.3,
-          "close": 1502.5
-        },
         {
           "date": "2026-06-30",
           "open": 1504.0,
@@ -3576,27 +3569,27 @@
           "open": 1060.0,
           "high": 1066.7,
           "low": 1052.0,
-          "close": 1059.8
+          "close": 1066.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1062.0,
+          "high": 1081.0,
+          "low": 1037.8,
+          "close": 1040.2
         }
       ]
     },
     {
       "ticker": "ADANIPORTS.NS",
-      "avg_range_pct": 2.2453541671787245,
+      "avg_range_pct": 2.2412609215741024,
       "tier": "low",
-      "last_close": 1817.5999755859375,
-      "last_change_pct": -0.9913973612652118,
+      "last_close": 1826.300048828125,
+      "last_change_pct": 0.34615652901785715,
       "trades": 10,
       "win_rate": 50.0,
       "total_return_pct": 3.9352919277831644,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1809.5,
-          "high": 1809.5,
-          "low": 1770.5,
-          "close": 1776.1
-        },
         {
           "date": "2026-06-30",
           "open": 1786.9,
@@ -4469,28 +4462,28 @@
           "date": "2026-12-29",
           "open": 1826.7,
           "high": 1831.2,
-          "low": 1816.1,
-          "close": 1817.6
+          "low": 1815.2,
+          "close": 1820.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1827.0,
+          "high": 1854.8,
+          "low": 1825.0,
+          "close": 1826.3
         }
       ]
     },
     {
       "ticker": "ADANIPOWER.NS",
-      "avg_range_pct": 2.757338091700337,
+      "avg_range_pct": 2.7712177252260553,
       "tier": "medium",
-      "last_close": 185.82000732421875,
-      "last_change_pct": -1.2488658487505868,
-      "trades": 8,
-      "win_rate": 37.5,
-      "total_return_pct": -1.7507516937215835,
+      "last_close": 182.4499969482422,
+      "last_change_pct": -2.3809508258768823,
+      "trades": 9,
+      "win_rate": 33.33333333333333,
+      "total_return_pct": -4.596591795597602,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 228.12,
-          "high": 228.6,
-          "low": 224.53,
-          "close": 227.05
-        },
         {
           "date": "2026-06-30",
           "open": 228.0,
@@ -5364,27 +5357,27 @@
           "open": 187.1,
           "high": 188.8,
           "low": 185.5,
-          "close": 185.82
+          "close": 186.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 186.89,
+          "high": 188.8,
+          "low": 182.32,
+          "close": 182.45
         }
       ]
     },
     {
       "ticker": "AMBUJACEM.NS",
-      "avg_range_pct": 2.4920962121287946,
-      "tier": "low",
-      "last_close": 329.04998779296875,
-      "last_change_pct": -0.7989220128241906,
-      "trades": 14,
-      "win_rate": 21.428571428571427,
-      "total_return_pct": -5.472950460511331,
+      "avg_range_pct": 2.5391027028213613,
+      "tier": "medium",
+      "last_close": 319.20001220703125,
+      "last_change_pct": -2.4151616475312156,
+      "trades": 10,
+      "win_rate": 40.0,
+      "total_return_pct": -0.4890088484861814,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 421.55,
-          "high": 427.25,
-          "low": 420.35,
-          "close": 424.25
-        },
         {
           "date": "2026-06-30",
           "open": 425.0,
@@ -6257,28 +6250,28 @@
           "date": "2026-12-29",
           "open": 331.5,
           "high": 333.45,
-          "low": 325.1,
-          "close": 329.05
+          "low": 325.05,
+          "close": 327.1
+        },
+        {
+          "date": "2026-12-30",
+          "open": 329.55,
+          "high": 340.25,
+          "low": 316.25,
+          "close": 319.2
         }
       ]
     },
     {
       "ticker": "APOLLOHOSP.NS",
-      "avg_range_pct": 1.9917498944739767,
+      "avg_range_pct": 1.9903329916290253,
       "tier": "low",
-      "last_close": 9430.0,
-      "last_change_pct": -0.5641377128697211,
+      "last_close": 9520.0,
+      "last_change_pct": 0.6342494714587738,
       "trades": 4,
       "win_rate": 25.0,
       "total_return_pct": -3.0427276655367335,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 8689.8842,
-          "high": 8723.8447,
-          "low": 8594.9947,
-          "close": 8644.9365
-        },
         {
           "date": "2026-06-30",
           "open": 8644.4372,
@@ -7152,27 +7145,27 @@
           "open": 9483.5,
           "high": 9577.0,
           "low": 9388.5,
-          "close": 9430.0
+          "close": 9460.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 9459.0,
+          "high": 9558.0,
+          "low": 9432.5,
+          "close": 9520.0
         }
       ]
     },
     {
       "ticker": "ASIANPAINT.NS",
-      "avg_range_pct": 1.9747579405221178,
+      "avg_range_pct": 1.9794032951726217,
       "tier": "low",
-      "last_close": 2443.60009765625,
-      "last_change_pct": -1.3842288243789482,
+      "last_close": 2423.0,
+      "last_change_pct": -1.1020408163265307,
       "trades": 20,
       "win_rate": 20.0,
       "total_return_pct": -15.763330925694184,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 2625.0936,
-          "high": 2681.4603,
-          "low": 2623.7966,
-          "close": 2650.6331
-        },
         {
           "date": "2026-06-30",
           "open": 2651.7306,
@@ -8046,27 +8039,27 @@
           "open": 2475.0,
           "high": 2477.8,
           "low": 2436.8,
-          "close": 2443.6001
+          "close": 2450.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2449.1001,
+          "high": 2480.5,
+          "low": 2413.5,
+          "close": 2423.0
         }
       ]
     },
     {
       "ticker": "AXISBANK.NS",
-      "avg_range_pct": 1.9481131699284753,
+      "avg_range_pct": 1.940480662857374,
       "tier": "low",
-      "last_close": 1395.800048828125,
-      "last_change_pct": 0.12912832339490674,
+      "last_close": 1394.5999755859375,
+      "last_change_pct": -0.02151041815710324,
       "trades": 11,
       "win_rate": 45.45454545454545,
-      "total_return_pct": -3.2917211694639703,
+      "total_return_pct": -3.3778096373396873,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1391.5269,
-          "high": 1391.5269,
-          "low": 1351.158,
-          "close": 1355.7545
-        },
         {
           "date": "2026-06-30",
           "open": 1356.6537,
@@ -8939,28 +8932,28 @@
           "date": "2026-12-29",
           "open": 1396.3,
           "high": 1410.5,
-          "low": 1388.9,
-          "close": 1395.8
+          "low": 1387.6,
+          "close": 1394.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1399.0,
+          "high": 1413.0,
+          "low": 1386.2,
+          "close": 1394.6
         }
       ]
     },
     {
       "ticker": "BAJAJ-AUTO.NS",
-      "avg_range_pct": 2.1420665016507936,
+      "avg_range_pct": 2.130956543574224,
       "tier": "low",
-      "last_close": 10398.0,
-      "last_change_pct": 0.5609284332688588,
-      "trades": 8,
-      "win_rate": 25.0,
-      "total_return_pct": -7.34916104891552,
+      "last_close": 10453.0,
+      "last_change_pct": 0.1533007569224873,
+      "trades": 7,
+      "win_rate": 14.285714285714285,
+      "total_return_pct": -10.225859278639685,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 9874.0,
-          "high": 9893.0,
-          "low": 9605.0,
-          "close": 9630.0
-        },
         {
           "date": "2026-06-30",
           "open": 9665.0,
@@ -9834,27 +9827,27 @@
           "open": 10371.0,
           "high": 10561.0,
           "low": 10371.0,
-          "close": 10398.0
+          "close": 10437.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 10430.0,
+          "high": 10570.0,
+          "low": 10403.0,
+          "close": 10453.0
         }
       ]
     },
     {
       "ticker": "BAJAJFINSV.NS",
-      "avg_range_pct": 2.116227918019046,
+      "avg_range_pct": 2.1316098400855656,
       "tier": "low",
-      "last_close": 1821.800048828125,
-      "last_change_pct": -0.17533979023972604,
+      "last_close": 1809.0,
+      "last_change_pct": -0.2701375129891923,
       "trades": 19,
-      "win_rate": 26.31578947368421,
-      "total_return_pct": -5.224941249989299,
+      "win_rate": 31.57894736842105,
+      "total_return_pct": -3.1334353371040247,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1763.0955,
-          "high": 1785.4764,
-          "low": 1753.6036,
-          "close": 1757.8
-        },
         {
           "date": "2026-06-30",
           "open": 1760.0,
@@ -10727,28 +10720,28 @@
           "date": "2026-12-29",
           "open": 1826.9,
           "high": 1830.0,
-          "low": 1815.0,
-          "close": 1821.8
+          "low": 1813.9,
+          "close": 1813.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1820.0,
+          "high": 1871.2,
+          "low": 1804.5,
+          "close": 1809.0
         }
       ]
     },
     {
       "ticker": "BAJAJHLDNG.NS",
-      "avg_range_pct": 2.667873122280176,
+      "avg_range_pct": 2.67736868036662,
       "tier": "medium",
-      "last_close": 11599.0,
-      "last_change_pct": -0.676485699606097,
+      "last_close": 11577.0,
+      "last_change_pct": -0.48138915155162043,
       "trades": 17,
       "win_rate": 29.411764705882355,
-      "total_return_pct": -12.64536512645792,
+      "total_return_pct": -12.485708415148034,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 10408.5989,
-          "high": 10499.9282,
-          "low": 10365.3893,
-          "close": 10401.7246
-        },
         {
           "date": "2026-06-30",
           "open": 10484.2463,
@@ -11621,28 +11614,28 @@
           "date": "2026-12-29",
           "open": 11678.0,
           "high": 11815.0,
-          "low": 11590.0,
-          "close": 11599.0
+          "low": 11571.0,
+          "close": 11633.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 11658.0,
+          "high": 11797.0,
+          "low": 11527.0,
+          "close": 11577.0
         }
       ]
     },
     {
       "ticker": "BAJFINANCE.NS",
-      "avg_range_pct": 2.3602126325264714,
+      "avg_range_pct": 2.37529255829369,
       "tier": "low",
-      "last_close": 1084.199951171875,
-      "last_change_pct": -0.5047260940119563,
+      "last_close": 1085.800048828125,
+      "last_change_pct": -0.4127304226792142,
       "trades": 11,
       "win_rate": 45.45454545454545,
       "total_return_pct": -4.75880179869716,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 969.3412,
-          "high": 986.2374,
-          "low": 969.3412,
-          "close": 976.05
-        },
         {
           "date": "2026-06-30",
           "open": 986.9,
@@ -12515,28 +12508,28 @@
           "date": "2026-12-29",
           "open": 1089.7,
           "high": 1092.2,
-          "low": 1081.3,
-          "close": 1084.2
+          "low": 1078.4,
+          "close": 1090.3
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1090.0,
+          "high": 1114.6,
+          "low": 1078.0,
+          "close": 1085.8
         }
       ]
     },
     {
       "ticker": "BANKBARODA.NS",
-      "avg_range_pct": 2.2445454561259375,
+      "avg_range_pct": 2.2413343711286005,
       "tier": "low",
-      "last_close": 289.1499938964844,
-      "last_change_pct": -1.9830529164459747,
-      "trades": 11,
-      "win_rate": 18.181818181818183,
-      "total_return_pct": -8.731524345608541,
+      "last_close": 288.54998779296875,
+      "last_change_pct": -0.6712606564651463,
+      "trades": 10,
+      "win_rate": 20.0,
+      "total_return_pct": -8.55168690296902,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 279.5,
-          "high": 279.9,
-          "low": 271.45,
-          "close": 272.8
-        },
         {
           "date": "2026-06-30",
           "open": 273.8,
@@ -13409,28 +13402,28 @@
           "date": "2026-12-29",
           "open": 294.0,
           "high": 294.1,
-          "low": 288.8,
-          "close": 289.15
+          "low": 288.05,
+          "close": 290.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 290.5,
+          "high": 293.5,
+          "low": 286.45,
+          "close": 288.55
         }
       ]
     },
     {
       "ticker": "BEL.NS",
-      "avg_range_pct": 1.9055756155621546,
+      "avg_range_pct": 1.8964406033360983,
       "tier": "low",
-      "last_close": 398.95001220703125,
-      "last_change_pct": -3.5886843943956803,
-      "trades": 10,
-      "win_rate": 40.0,
-      "total_return_pct": 0.19908424180465367,
+      "last_close": 397.04998779296875,
+      "last_change_pct": -0.7375030517578125,
+      "trades": 11,
+      "win_rate": 45.45454545454545,
+      "total_return_pct": 0.8871767219340603,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 406.2485,
-          "high": 417.7329,
-          "low": 403.0029,
-          "close": 411.042
-        },
         {
           "date": "2026-06-30",
           "open": 412.9394,
@@ -14303,28 +14296,28 @@
           "date": "2026-12-29",
           "open": 413.0,
           "high": 413.0,
-          "low": 398.25,
-          "close": 398.95
+          "low": 397.85,
+          "close": 400.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 400.0,
+          "high": 405.15,
+          "low": 395.85,
+          "close": 397.05
         }
       ]
     },
     {
       "ticker": "BHARTIARTL.NS",
-      "avg_range_pct": 1.881857849878479,
+      "avg_range_pct": 1.892309464441973,
       "tier": "low",
-      "last_close": 1941.199951171875,
-      "last_change_pct": -0.26716364452127006,
+      "last_close": 1948.800048828125,
+      "last_change_pct": -0.26611827901100304,
       "trades": 8,
       "win_rate": 12.5,
-      "total_return_pct": -3.855276215901926,
+      "total_return_pct": -4.121394494912929,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1814.267,
-          "high": 1826.8092,
-          "low": 1810.3167,
-          "close": 1818.2173
-        },
         {
           "date": "2026-06-30",
           "open": 1829.9694,
@@ -15196,29 +15189,29 @@
         {
           "date": "2026-12-29",
           "open": 1946.0,
-          "high": 1952.7,
+          "high": 1954.0,
           "low": 1929.0,
-          "close": 1941.2
+          "close": 1954.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1955.0,
+          "high": 1974.9,
+          "low": 1932.7,
+          "close": 1948.8
         }
       ]
     },
     {
       "ticker": "BOSCHLTD.NS",
-      "avg_range_pct": 2.5816738110168704,
+      "avg_range_pct": 2.5739117573533643,
       "tier": "medium",
-      "last_close": 2805.0,
-      "last_change_pct": 1.4466546112115732,
-      "trades": 15,
-      "win_rate": 40.0,
-      "total_return_pct": -6.310001896390464,
+      "last_close": 2820.0,
+      "last_change_pct": 0.7142857142857143,
+      "trades": 14,
+      "win_rate": 50.0,
+      "total_return_pct": -4.818688339335459,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 2018.219,
-          "high": 2038.0883,
-          "low": 1962.3367,
-          "close": 1981.2125
-        },
         {
           "date": "2026-06-30",
           "open": 1996.8595,
@@ -16092,27 +16085,27 @@
           "open": 2760.0,
           "high": 2880.0,
           "low": 2745.0,
-          "close": 2805.0
+          "close": 2800.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2800.0,
+          "high": 2830.0,
+          "low": 2750.0,
+          "close": 2820.0
         }
       ]
     },
     {
       "ticker": "BPCL.NS",
-      "avg_range_pct": 2.2377862803067066,
+      "avg_range_pct": 2.23403231907082,
       "tier": "low",
-      "last_close": 290.1000061035156,
-      "last_change_pct": -0.9221249323829247,
+      "last_close": 292.3500061035156,
+      "last_change_pct": -0.3238942137712216,
       "trades": 9,
       "win_rate": 66.66666666666666,
       "total_return_pct": 5.020844527170631,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 308.7,
-          "high": 309.0,
-          "low": 299.75,
-          "close": 300.8
-        },
         {
           "date": "2026-06-30",
           "open": 301.2,
@@ -16984,29 +16977,29 @@
         {
           "date": "2026-12-29",
           "open": 292.7,
-          "high": 292.7,
+          "high": 293.3,
           "low": 289.0,
-          "close": 290.1
+          "close": 293.3
+        },
+        {
+          "date": "2026-12-30",
+          "open": 292.9,
+          "high": 298.9,
+          "low": 291.85,
+          "close": 292.35
         }
       ]
     },
     {
       "ticker": "BRITANNIA.NS",
-      "avg_range_pct": 2.047924528136985,
+      "avg_range_pct": 2.0433690500619246,
       "tier": "low",
-      "last_close": 4704.60009765625,
-      "last_change_pct": 1.3922434839709052,
-      "trades": 16,
-      "win_rate": 18.75,
-      "total_return_pct": -8.543636087368986,
+      "last_close": 4645.5,
+      "last_change_pct": -1.4489330798389286,
+      "trades": 15,
+      "win_rate": 13.333333333333334,
+      "total_return_pct": -11.78602102769563,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 5147.2754,
-          "high": 5158.0952,
-          "low": 5001.6999,
-          "close": 5018.4214
-        },
         {
           "date": "2026-06-30",
           "open": 5028.2575,
@@ -17878,29 +17871,29 @@
         {
           "date": "2026-12-29",
           "open": 4640.0,
-          "high": 4711.1001,
+          "high": 4716.6001,
           "low": 4601.3999,
-          "close": 4704.6001
+          "close": 4713.7998
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4710.0,
+          "high": 4749.0,
+          "low": 4636.1001,
+          "close": 4645.5
         }
       ]
     },
     {
       "ticker": "CANBK.NS",
-      "avg_range_pct": 2.3813968192603094,
+      "avg_range_pct": 2.3741696041412284,
       "tier": "low",
-      "last_close": 120.76000213623047,
-      "last_change_pct": -2.6599995867359967,
+      "last_close": 120.44999694824219,
+      "last_change_pct": -0.45454797665934915,
       "trades": 16,
-      "win_rate": 37.5,
-      "total_return_pct": -0.06349506227676338,
+      "win_rate": 31.25,
+      "total_return_pct": -1.805328767280606,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 128.86,
-          "high": 129.59,
-          "low": 125.38,
-          "close": 125.86
-        },
         {
           "date": "2026-06-30",
           "open": 126.9,
@@ -18773,28 +18766,28 @@
           "date": "2026-12-29",
           "open": 124.05,
           "high": 124.32,
-          "low": 120.62,
-          "close": 120.76
+          "low": 120.51,
+          "close": 121.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 121.85,
+          "high": 122.58,
+          "low": 119.75,
+          "close": 120.45
         }
       ]
     },
     {
       "ticker": "CGPOWER.NS",
-      "avg_range_pct": 2.705134270473216,
+      "avg_range_pct": 2.717010236413332,
       "tier": "medium",
-      "last_close": 775.25,
-      "last_change_pct": -0.6917343553682241,
+      "last_close": 751.1500244140625,
+      "last_change_pct": -3.1648817077002254,
       "trades": 26,
       "win_rate": 26.923076923076923,
       "total_return_pct": -18.841211237954422,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 960.1,
-          "high": 965.35,
-          "low": 936.3,
-          "close": 956.25
-        },
         {
           "date": "2026-06-30",
           "open": 963.1,
@@ -19667,28 +19660,28 @@
           "date": "2026-12-29",
           "open": 781.0,
           "high": 785.4,
-          "low": 774.25,
-          "close": 775.25
+          "low": 770.0,
+          "close": 775.7
+        },
+        {
+          "date": "2026-12-30",
+          "open": 775.7,
+          "high": 780.5,
+          "low": 750.55,
+          "close": 751.15
         }
       ]
     },
     {
       "ticker": "CHOLAFIN.NS",
-      "avg_range_pct": 2.5299849940474872,
+      "avg_range_pct": 2.5320814885647107,
       "tier": "medium",
-      "last_close": 1741.0999755859375,
-      "last_change_pct": -0.6788376733635196,
+      "last_close": 1712.0999755859375,
+      "last_change_pct": -2.020146980366548,
       "trades": 9,
-      "win_rate": 33.33333333333333,
-      "total_return_pct": -2.338273535101975,
+      "win_rate": 22.22222222222222,
+      "total_return_pct": -3.097148117982024,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1813.8875,
-          "high": 1823.1839,
-          "low": 1764.1071,
-          "close": 1773.3035
-        },
         {
           "date": "2026-06-30",
           "open": 1782.0,
@@ -20561,28 +20554,28 @@
           "date": "2026-12-29",
           "open": 1759.1,
           "high": 1764.6,
-          "low": 1739.5,
-          "close": 1741.1
+          "low": 1737.0,
+          "close": 1747.4
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1739.6,
+          "high": 1764.2,
+          "low": 1705.0,
+          "close": 1712.1
         }
       ]
     },
     {
       "ticker": "CIPLA.NS",
-      "avg_range_pct": 1.920794069391599,
+      "avg_range_pct": 1.9113965433962175,
       "tier": "low",
-      "last_close": 1516.0,
-      "last_change_pct": -1.4880774612231034,
-      "trades": 7,
-      "win_rate": 28.57142857142857,
-      "total_return_pct": -4.555972112502772,
+      "last_close": 1513.800048828125,
+      "last_change_pct": 0.052878309856245864,
+      "trades": 8,
+      "win_rate": 37.5,
+      "total_return_pct": -3.6010783808013844,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1443.7,
-          "high": 1490.1,
-          "low": 1441.5,
-          "close": 1454.1
-        },
         {
           "date": "2026-06-30",
           "open": 1455.7,
@@ -21455,40 +21448,40 @@
           "date": "2026-12-29",
           "open": 1545.0,
           "high": 1547.0,
-          "low": 1513.1,
-          "close": 1516.0
+          "low": 1506.5,
+          "close": 1513.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1515.0,
+          "high": 1529.4,
+          "low": 1503.4,
+          "close": 1513.8
         }
       ]
     },
     {
       "ticker": "COALINDIA.NS",
-      "avg_range_pct": 1.7383342831700639,
+      "avg_range_pct": 1.7343526891651144,
       "tier": "low",
-      "last_close": 380.1000061035156,
-      "last_change_pct": -1.2085754116918452,
+      "last_close": 379.1499938964844,
+      "last_change_pct": -0.7980162776380896,
       "trades": 16,
       "win_rate": 37.5,
-      "total_return_pct": -1.1596133234856247,
+      "total_return_pct": -1.7483181977826714,
       "history": [
         {
-          "date": "2026-06-29",
-          "open": 413.8682,
-          "high": 425.5057,
-          "low": 413.4882,
-          "close": 422.6082
-        },
-        {
           "date": "2026-06-30",
-          "open": 423.3208,
-          "high": 424.5083,
-          "low": 416.0533,
+          "open": 423.3207,
+          "high": 424.5082,
+          "low": 416.0532,
           "close": 417.0982
         },
         {
           "date": "2026-07-01",
-          "open": 417.0508,
-          "high": 417.0508,
-          "low": 411.5408,
+          "open": 417.0507,
+          "high": 417.0507,
+          "low": 411.5407,
           "close": 413.0132
         },
         {
@@ -21620,7 +21613,7 @@
         {
           "date": "2026-07-28",
           "open": 401.7557,
-          "high": 402.4207,
+          "high": 402.4208,
           "low": 386.4607,
           "close": 389.6432
         },
@@ -21692,7 +21685,7 @@
           "open": 395.6668,
           "high": 398.0254,
           "low": 393.9821,
-          "close": 397.2071
+          "close": 397.2072
         },
         {
           "date": "2026-08-12",
@@ -21766,15 +21759,15 @@
         },
         {
           "date": "2026-08-26",
-          "open": 389.8906,
+          "open": 389.8907,
           "high": 390.2757,
-          "low": 386.4249,
+          "low": 386.425,
           "close": 388.4466
         },
         {
           "date": "2026-08-27",
           "open": 388.4466,
-          "high": 389.8426,
+          "high": 389.8425,
           "low": 383.5369,
           "close": 385.0772
         },
@@ -22349,28 +22342,28 @@
           "date": "2026-12-29",
           "open": 382.0,
           "high": 383.65,
-          "low": 380.0,
-          "close": 380.1
+          "low": 379.95,
+          "close": 382.2
+        },
+        {
+          "date": "2026-12-30",
+          "open": 383.0,
+          "high": 387.5,
+          "low": 378.65,
+          "close": 379.15
         }
       ]
     },
     {
       "ticker": "CUMMINSIND.NS",
-      "avg_range_pct": 2.4933513340417717,
-      "tier": "low",
-      "last_close": 4285.60009765625,
-      "last_change_pct": -1.4124661224695192,
-      "trades": 15,
-      "win_rate": 33.33333333333333,
-      "total_return_pct": -0.634317419136937,
+      "avg_range_pct": 2.5008365709449523,
+      "tier": "medium",
+      "last_close": 4154.7998046875,
+      "last_change_pct": -4.055054997604485,
+      "trades": 14,
+      "win_rate": 21.428571428571427,
+      "total_return_pct": -21.01653147510024,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 5652.1199,
-          "high": 5659.5582,
-          "low": 5460.2117,
-          "close": 5495.9155
-        },
         {
           "date": "2026-06-30",
           "open": 5536.5782,
@@ -23243,28 +23236,28 @@
           "date": "2026-12-29",
           "open": 4347.0,
           "high": 4378.0,
-          "low": 4247.7002,
-          "close": 4285.6001
+          "low": 4245.1001,
+          "close": 4330.3999
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4308.8999,
+          "high": 4329.2998,
+          "low": 4140.6001,
+          "close": 4154.7998
         }
       ]
     },
     {
       "ticker": "DIVISLAB.NS",
-      "avg_range_pct": 2.3595925754042715,
+      "avg_range_pct": 2.358409934426411,
       "tier": "low",
-      "last_close": 13169.0,
-      "last_change_pct": 1.6597190057125213,
+      "last_close": 13153.0,
+      "last_change_pct": -0.7545461404964914,
       "trades": 4,
       "win_rate": 100.0,
       "total_return_pct": 8.259645244712418,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 6672.4846,
-          "high": 6707.3409,
-          "low": 6508.6602,
-          "close": 6530.5698
-        },
         {
           "date": "2026-06-30",
           "open": 6533.5574,
@@ -24138,27 +24131,27 @@
           "open": 12900.0,
           "high": 13280.0,
           "low": 12894.0,
-          "close": 13169.0
+          "close": 13253.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 13275.0,
+          "high": 13297.0,
+          "low": 12914.0,
+          "close": 13153.0
         }
       ]
     },
     {
       "ticker": "DLF.NS",
-      "avg_range_pct": 2.478158407107092,
+      "avg_range_pct": 2.4777621363618714,
       "tier": "low",
-      "last_close": 779.4000244140625,
-      "last_change_pct": -0.0769199469150641,
+      "last_close": 776.7000122070312,
+      "last_change_pct": -0.42307535807291663,
       "trades": 5,
-      "win_rate": 60.0,
-      "total_return_pct": 3.97306520192058,
+      "win_rate": 40.0,
+      "total_return_pct": 0.8270019054508699,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 614.2877,
-          "high": 620.8058,
-          "low": 603.8191,
-          "close": 607.1276
-        },
         {
           "date": "2026-06-30",
           "open": 606.6831,
@@ -25032,27 +25025,27 @@
           "open": 782.0,
           "high": 785.0,
           "low": 776.3,
-          "close": 779.4
+          "close": 780.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 780.5,
+          "high": 791.75,
+          "low": 770.4,
+          "close": 776.7
         }
       ]
     },
     {
       "ticker": "DMART.NS",
-      "avg_range_pct": 2.1761851207632414,
+      "avg_range_pct": 2.1834658798315876,
       "tier": "low",
-      "last_close": 3404.300048828125,
-      "last_change_pct": -0.8071081343786422,
+      "last_close": 3484.0,
+      "last_change_pct": 2.1850711247983576,
       "trades": 18,
-      "win_rate": 27.77777777777778,
-      "total_return_pct": -9.304473824635007,
+      "win_rate": 33.33333333333333,
+      "total_return_pct": -7.020092962983642,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 4290.1001,
-          "high": 4385.0,
-          "low": 4277.7002,
-          "close": 4357.0
-        },
         {
           "date": "2026-06-30",
           "open": 4357.8999,
@@ -25925,28 +25918,28 @@
           "date": "2026-12-29",
           "open": 3430.0,
           "high": 3444.0,
-          "low": 3401.3,
-          "close": 3404.3
+          "low": 3400.0,
+          "close": 3409.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3399.8999,
+          "high": 3512.5,
+          "low": 3396.0,
+          "close": 3484.0
         }
       ]
     },
     {
       "ticker": "DRREDDY.NS",
-      "avg_range_pct": 2.1187884276162303,
+      "avg_range_pct": 2.1049943875078645,
       "tier": "low",
-      "last_close": 1350.800048828125,
-      "last_change_pct": -0.5667980251656238,
-      "trades": 8,
-      "win_rate": 37.5,
-      "total_return_pct": 2.830770580058536,
+      "last_close": 1337.699951171875,
+      "last_change_pct": -1.4948489564156848,
+      "trades": 7,
+      "win_rate": 28.57142857142857,
+      "total_return_pct": 2.5936510121556724,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1379.6508,
-          "high": 1405.9838,
-          "low": 1347.2563,
-          "close": 1367.0308
-        },
         {
           "date": "2026-06-30",
           "open": 1366.3352,
@@ -26820,27 +26813,27 @@
           "open": 1356.8,
           "high": 1364.7,
           "low": 1349.0,
-          "close": 1350.8
+          "close": 1358.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1357.9,
+          "high": 1364.0,
+          "low": 1329.7,
+          "close": 1337.7
         }
       ]
     },
     {
       "ticker": "EICHERMOT.NS",
-      "avg_range_pct": 2.0204911473364815,
+      "avg_range_pct": 2.010937815487534,
       "tier": "low",
-      "last_close": 8418.5,
-      "last_change_pct": -0.24882990698501095,
+      "last_close": 8430.0,
+      "last_change_pct": 0.35714285714285715,
       "trades": 4,
       "win_rate": 0.0,
       "total_return_pct": -2.6783352398179403,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 7472.7466,
-          "high": 7527.6714,
-          "low": 7298.5705,
-          "close": 7349.042
-        },
         {
           "date": "2026-06-30",
           "open": 7315.3941,
@@ -27713,28 +27706,28 @@
           "date": "2026-12-29",
           "open": 8455.0,
           "high": 8510.0,
-          "low": 8407.0,
-          "close": 8418.5
+          "low": 8379.5,
+          "close": 8400.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 8421.0,
+          "high": 8524.0,
+          "low": 8390.5,
+          "close": 8430.0
         }
       ]
     },
     {
       "ticker": "ENRIN.NS",
-      "avg_range_pct": 3.41692840133771,
+      "avg_range_pct": 3.404059626391528,
       "tier": "medium",
-      "last_close": 3348.699951171875,
-      "last_change_pct": 0.3536230984884191,
+      "last_close": 3286.60009765625,
+      "last_change_pct": -1.8925343983208955,
       "trades": 14,
       "win_rate": 50.0,
       "total_return_pct": 2.5199727277937454,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3695.0,
-          "high": 3711.5,
-          "low": 3540.0,
-          "close": 3583.8999
-        },
         {
           "date": "2026-06-30",
           "open": 3588.2,
@@ -28608,27 +28601,27 @@
           "open": 3320.2,
           "high": 3352.0,
           "low": 3305.3999,
-          "close": 3348.7
+          "close": 3350.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3329.0,
+          "high": 3368.6001,
+          "low": 3264.6001,
+          "close": 3286.6001
         }
       ]
     },
     {
       "ticker": "ETERNAL.NS",
-      "avg_range_pct": 2.732855805231027,
+      "avg_range_pct": 2.729945660164199,
       "tier": "medium",
-      "last_close": 409.3999938964844,
-      "last_change_pct": -0.6672328134719542,
-      "trades": 11,
-      "win_rate": 36.36363636363637,
-      "total_return_pct": 7.567165537967801,
+      "last_close": 412.8999938964844,
+      "last_change_pct": 0.13337887348804403,
+      "trades": 13,
+      "win_rate": 23.076923076923077,
+      "total_return_pct": -3.3329121148832614,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 260.0,
-          "high": 261.3,
-          "low": 257.05,
-          "close": 259.4
-        },
         {
           "date": "2026-06-30",
           "open": 260.2,
@@ -29502,27 +29495,27 @@
           "open": 411.3,
           "high": 413.8,
           "low": 407.0,
-          "close": 409.4
+          "close": 412.35
+        },
+        {
+          "date": "2026-12-30",
+          "open": 411.05,
+          "high": 415.5,
+          "low": 410.2,
+          "close": 412.9
         }
       ]
     },
     {
       "ticker": "GAIL.NS",
-      "avg_range_pct": 2.094652566497973,
+      "avg_range_pct": 2.0974048683767688,
       "tier": "low",
-      "last_close": 178.7899932861328,
-      "last_change_pct": -1.2973424486220464,
+      "last_close": 180.75,
+      "last_change_pct": 0.9776536312849162,
       "trades": 16,
       "win_rate": 43.75,
-      "total_return_pct": 0.18994135978772264,
+      "total_return_pct": 1.271981064144261,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 167.7289,
-          "high": 168.7284,
-          "low": 164.973,
-          "close": 167.1176
-        },
         {
           "date": "2026-06-30",
           "open": 167.8259,
@@ -30395,28 +30388,28 @@
           "date": "2026-12-29",
           "open": 180.0,
           "high": 180.5,
-          "low": 178.49,
-          "close": 178.79
+          "low": 178.4,
+          "close": 179.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 179.15,
+          "high": 183.75,
+          "low": 179.15,
+          "close": 180.75
         }
       ]
     },
     {
       "ticker": "GODREJCP.NS",
-      "avg_range_pct": 2.281448576919074,
+      "avg_range_pct": 2.2816633987078863,
       "tier": "low",
-      "last_close": 838.0,
-      "last_change_pct": -0.816667560028497,
-      "trades": 19,
-      "win_rate": 15.789473684210526,
-      "total_return_pct": -11.67003151929416,
+      "last_close": 838.5,
+      "last_change_pct": 0.41916167664670656,
+      "trades": 20,
+      "win_rate": 15.0,
+      "total_return_pct": -11.670031519294154,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1027.0665,
-          "high": 1032.5033,
-          "low": 1005.3192,
-          "close": 1010.1629
-        },
         {
           "date": "2026-06-30",
           "open": 1010.2618,
@@ -30461,10 +30454,10 @@
         },
         {
           "date": "2026-07-08",
-          "open": 1077.4808,
-          "high": 1087.3659,
-          "low": 1054.3495,
-          "close": 1062.8507
+          "open": 1077.4806,
+          "high": 1087.3658,
+          "low": 1054.3494,
+          "close": 1062.8506
         },
         {
           "date": "2026-07-09",
@@ -30482,10 +30475,10 @@
         },
         {
           "date": "2026-07-13",
-          "open": 1064.4325,
-          "high": 1067.2991,
-          "low": 1054.9426,
-          "close": 1056.4254
+          "open": 1064.4324,
+          "high": 1067.299,
+          "low": 1054.9425,
+          "close": 1056.4253
         },
         {
           "date": "2026-07-14",
@@ -30503,10 +30496,10 @@
         },
         {
           "date": "2026-07-16",
-          "open": 1046.738,
-          "high": 1055.7335,
-          "low": 1039.8184,
-          "close": 1045.5518
+          "open": 1046.7379,
+          "high": 1055.7334,
+          "low": 1039.8183,
+          "close": 1045.5516
         },
         {
           "date": "2026-07-17",
@@ -30517,17 +30510,17 @@
         },
         {
           "date": "2026-07-20",
-          "open": 1056.03,
-          "high": 1057.2162,
-          "low": 1043.6736,
-          "close": 1052.5702
+          "open": 1056.0301,
+          "high": 1057.2163,
+          "low": 1043.6737,
+          "close": 1052.5703
         },
         {
           "date": "2026-07-21",
-          "open": 1052.669,
-          "high": 1056.7219,
-          "low": 1026.0779,
-          "close": 1042.0918
+          "open": 1052.6691,
+          "high": 1056.722,
+          "low": 1026.078,
+          "close": 1042.0919
         },
         {
           "date": "2026-07-22",
@@ -30552,10 +30545,10 @@
         },
         {
           "date": "2026-07-27",
-          "open": 1052.7678,
-          "high": 1062.6529,
-          "low": 1048.9125,
-          "close": 1061.3678
+          "open": 1052.7679,
+          "high": 1062.653,
+          "low": 1048.9127,
+          "close": 1061.3679
         },
         {
           "date": "2026-07-28",
@@ -30608,10 +30601,10 @@
         },
         {
           "date": "2026-08-06",
-          "open": 1062.653,
-          "high": 1072.3405,
-          "low": 1058.8966,
-          "close": 1064.9266
+          "open": 1062.6531,
+          "high": 1072.3406,
+          "low": 1058.8967,
+          "close": 1064.9268
         },
         {
           "date": "2026-08-07",
@@ -30623,7 +30616,7 @@
         {
           "date": "2026-08-10",
           "open": 1040.2138,
-          "high": 1040.4114,
+          "high": 1040.4115,
           "low": 1008.9767,
           "close": 1021.1354
         },
@@ -31289,28 +31282,28 @@
           "date": "2026-12-29",
           "open": 844.9,
           "high": 846.2,
-          "low": 837.15,
-          "close": 838.0
+          "low": 835.0,
+          "close": 835.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 838.0,
+          "high": 851.0,
+          "low": 830.4,
+          "close": 838.5
         }
       ]
     },
     {
       "ticker": "GRASIM.NS",
-      "avg_range_pct": 2.079477896245545,
+      "avg_range_pct": 2.0770473636028557,
       "tier": "low",
-      "last_close": 3093.199951171875,
-      "last_change_pct": -1.0777432033118615,
+      "last_close": 3109.10009765625,
+      "last_change_pct": -0.009641882579143918,
       "trades": 7,
       "win_rate": 42.857142857142854,
       "total_return_pct": -0.00834023696422781,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3135.2328,
-          "high": 3135.2328,
-          "low": 3062.7587,
-          "close": 3070.634
-        },
         {
           "date": "2026-06-30",
           "open": 3075.4194,
@@ -32184,27 +32177,27 @@
           "open": 3126.8999,
           "high": 3127.0,
           "low": 3081.3,
-          "close": 3093.2
+          "close": 3109.3999
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3102.1001,
+          "high": 3164.2,
+          "low": 3100.1001,
+          "close": 3109.1001
         }
       ]
     },
     {
       "ticker": "HAL.NS",
-      "avg_range_pct": 2.2805175166248035,
+      "avg_range_pct": 2.2731544571806546,
       "tier": "low",
-      "last_close": 5447.5,
-      "last_change_pct": -3.4986713906111606,
-      "trades": 5,
-      "win_rate": 60.0,
-      "total_return_pct": 6.102790768359219,
+      "last_close": 5416.5,
+      "last_change_pct": -0.6511371973587674,
+      "trades": 6,
+      "win_rate": 66.66666666666666,
+      "total_return_pct": 7.85710388005319,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 4359.1668,
-          "high": 4369.3464,
-          "low": 4261.2651,
-          "close": 4334.0176
-        },
         {
           "date": "2026-06-30",
           "open": 4347.4903,
@@ -33078,27 +33071,27 @@
           "open": 5598.0,
           "high": 5598.0,
           "low": 5384.5,
-          "close": 5447.5
+          "close": 5452.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5450.0,
+          "high": 5485.0,
+          "low": 5400.0,
+          "close": 5416.5
         }
       ]
     },
     {
       "ticker": "HCLTECH.NS",
-      "avg_range_pct": 2.7308891247073785,
+      "avg_range_pct": 2.728671580060013,
       "tier": "medium",
-      "last_close": 1389.199951171875,
-      "last_change_pct": -1.4751807679521276,
+      "last_close": 1411.199951171875,
+      "last_change_pct": 0.807195268286545,
       "trades": 5,
       "win_rate": 40.0,
       "total_return_pct": 4.01537513764171,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1074.9583,
-          "high": 1087.4191,
-          "low": 1065.5392,
-          "close": 1081.6302
-        },
         {
           "date": "2026-06-30",
           "open": 1081.7285,
@@ -33108,17 +33101,17 @@
         },
         {
           "date": "2026-07-01",
-          "open": 1049.8407,
-          "high": 1056.2182,
-          "low": 1010.5943,
-          "close": 1014.7151
+          "open": 1049.8408,
+          "high": 1056.2183,
+          "low": 1010.5944,
+          "close": 1014.7152
         },
         {
           "date": "2026-07-02",
-          "open": 1029.2364,
-          "high": 1062.4977,
-          "low": 1028.2552,
-          "close": 1057.7881
+          "open": 1029.2365,
+          "high": 1062.4978,
+          "low": 1028.2553,
+          "close": 1057.7882
         },
         {
           "date": "2026-07-03",
@@ -33150,10 +33143,10 @@
         },
         {
           "date": "2026-07-09",
-          "open": 1122.5446,
-          "high": 1140.0093,
-          "low": 1099.8798,
-          "close": 1128.726
+          "open": 1122.5447,
+          "high": 1140.0094,
+          "low": 1099.88,
+          "close": 1128.7261
         },
         {
           "date": "2026-07-10",
@@ -33171,10 +33164,10 @@
         },
         {
           "date": "2026-07-14",
-          "open": 1177.3915,
-          "high": 1186.3201,
-          "low": 1142.0698,
-          "close": 1144.7189
+          "open": 1177.3914,
+          "high": 1186.3199,
+          "low": 1142.0697,
+          "close": 1144.7188
         },
         {
           "date": "2026-07-15",
@@ -33185,10 +33178,10 @@
         },
         {
           "date": "2026-07-16",
-          "open": 1153.2549,
-          "high": 1181.316,
-          "low": 1152.568,
-          "close": 1165.0288
+          "open": 1153.255,
+          "high": 1181.3162,
+          "low": 1152.5681,
+          "close": 1165.0289
         },
         {
           "date": "2026-07-17",
@@ -33972,27 +33965,27 @@
           "open": 1402.0,
           "high": 1410.2,
           "low": 1384.9,
-          "close": 1389.2
+          "close": 1399.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1404.1,
+          "high": 1422.8,
+          "low": 1398.0,
+          "close": 1411.2
         }
       ]
     },
     {
       "ticker": "HDFCAMC.NS",
-      "avg_range_pct": 2.4872542655230947,
+      "avg_range_pct": 2.4853101738131462,
       "tier": "low",
-      "last_close": 2664.199951171875,
-      "last_change_pct": 0.6269773720857535,
+      "last_close": 2642.300048828125,
+      "last_change_pct": -1.0745021030278923,
       "trades": 12,
       "win_rate": 50.0,
-      "total_return_pct": -1.3001947017110176,
+      "total_return_pct": 0.38549315866518574,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 2638.0,
-          "high": 2679.8999,
-          "low": 2594.3999,
-          "close": 2606.6001
-        },
         {
           "date": "2026-06-30",
           "open": 2625.8,
@@ -34866,27 +34859,27 @@
           "open": 2647.6001,
           "high": 2671.5,
           "low": 2631.3,
-          "close": 2664.2
+          "close": 2671.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2672.0,
+          "high": 2713.8,
+          "low": 2633.5,
+          "close": 2642.3
         }
       ]
     },
     {
       "ticker": "HDFCBANK.NS",
-      "avg_range_pct": 1.7857927907320614,
+      "avg_range_pct": 1.7929048440965163,
       "tier": "low",
-      "last_close": 847.0999755859375,
-      "last_change_pct": -1.2185892782677188,
-      "trades": 14,
-      "win_rate": 21.428571428571427,
-      "total_return_pct": -3.340211875139947,
+      "last_close": 835.9500122070312,
+      "last_change_pct": -1.7396400579451954,
+      "trades": 13,
+      "win_rate": 15.384615384615385,
+      "total_return_pct": -4.187384726286754,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 800.0,
-          "high": 805.9,
-          "low": 793.3,
-          "close": 798.9
-        },
         {
           "date": "2026-06-30",
           "open": 806.1,
@@ -35760,27 +35753,27 @@
           "open": 861.4,
           "high": 862.8,
           "low": 845.2,
-          "close": 847.1
+          "close": 850.75
+        },
+        {
+          "date": "2026-12-30",
+          "open": 855.05,
+          "high": 855.4,
+          "low": 834.65,
+          "close": 835.95
         }
       ]
     },
     {
       "ticker": "HDFCLIFE.NS",
-      "avg_range_pct": 2.31676982696268,
+      "avg_range_pct": 2.320422671879211,
       "tier": "low",
-      "last_close": 584.4000244140625,
-      "last_change_pct": -0.9323613786019173,
+      "last_close": 589.0,
+      "last_change_pct": 0.2894623263010398,
       "trades": 9,
       "win_rate": 44.44444444444444,
       "total_return_pct": 2.8270224149942136,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 584.45,
-          "high": 587.45,
-          "low": 579.1,
-          "close": 583.25
-        },
         {
           "date": "2026-06-30",
           "open": 583.7,
@@ -36654,27 +36647,27 @@
           "open": 590.0,
           "high": 592.75,
           "low": 581.35,
-          "close": 584.4
+          "close": 587.3
+        },
+        {
+          "date": "2026-12-30",
+          "open": 586.9,
+          "high": 596.0,
+          "low": 584.8,
+          "close": 589.0
         }
       ]
     },
     {
       "ticker": "HINDALCO.NS",
-      "avg_range_pct": 2.1730544856088034,
+      "avg_range_pct": 2.18378108526796,
       "tier": "low",
-      "last_close": 904.75,
-      "last_change_pct": -1.443355119825708,
-      "trades": 13,
-      "win_rate": 53.84615384615385,
-      "total_return_pct": 0.41752386984464795,
+      "last_close": 879.2999877929688,
+      "last_change_pct": -2.4841991916175585,
+      "trades": 12,
+      "win_rate": 58.333333333333336,
+      "total_return_pct": 1.2329104464741354,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 947.1589,
-          "high": 968.4479,
-          "low": 947.0595,
-          "close": 958.7982
-        },
         {
           "date": "2026-06-30",
           "open": 952.0335,
@@ -37547,28 +37540,28 @@
           "date": "2026-12-29",
           "open": 914.0,
           "high": 917.3,
-          "low": 902.05,
-          "close": 904.75
+          "low": 900.0,
+          "close": 901.7
+        },
+        {
+          "date": "2026-12-30",
+          "open": 904.0,
+          "high": 906.2,
+          "low": 876.75,
+          "close": 879.3
         }
       ]
     },
     {
       "ticker": "HINDUNILVR.NS",
-      "avg_range_pct": 1.9014742539036438,
+      "avg_range_pct": 1.9031295722713941,
       "tier": "low",
-      "last_close": 2142.5,
-      "last_change_pct": -0.3024662633783155,
+      "last_close": 2127.0,
+      "last_change_pct": -1.0605660205726346,
       "trades": 13,
       "win_rate": 7.6923076923076925,
-      "total_return_pct": -7.949422528308828,
+      "total_return_pct": -8.670688233287889,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 2151.5946,
-          "high": 2169.3263,
-          "low": 2122.867,
-          "close": 2131.0891
-        },
         {
           "date": "2026-06-30",
           "open": 2130.792,
@@ -38442,27 +38435,27 @@
           "open": 2141.1001,
           "high": 2152.8999,
           "low": 2125.1001,
-          "close": 2142.5
+          "close": 2149.8
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2144.8999,
+          "high": 2166.6001,
+          "low": 2115.7,
+          "close": 2127.0
         }
       ]
     },
     {
       "ticker": "HINDZINC.NS",
-      "avg_range_pct": 2.4098268425509377,
+      "avg_range_pct": 2.4153875688802744,
       "tier": "low",
-      "last_close": 525.1500244140625,
-      "last_change_pct": -0.718402061683181,
-      "trades": 7,
-      "win_rate": 57.14285714285714,
-      "total_return_pct": 4.043169865032381,
+      "last_close": 515.8499755859375,
+      "last_change_pct": -1.2632857626345224,
+      "trades": 6,
+      "win_rate": 66.66666666666666,
+      "total_return_pct": 4.427686180187393,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 518.05,
-          "high": 528.85,
-          "low": 518.05,
-          "close": 525.5
-        },
         {
           "date": "2026-06-30",
           "open": 525.4,
@@ -39335,28 +39328,28 @@
           "date": "2026-12-29",
           "open": 531.0,
           "high": 531.35,
-          "low": 524.1,
-          "close": 525.15
+          "low": 522.45,
+          "close": 522.45
+        },
+        {
+          "date": "2026-12-30",
+          "open": 522.0,
+          "high": 526.9,
+          "low": 514.35,
+          "close": 515.85
         }
       ]
     },
     {
       "ticker": "HYUNDAI.NS",
-      "avg_range_pct": 2.581560412984038,
+      "avg_range_pct": 2.558480528189271,
       "tier": "medium",
-      "last_close": 1811.5999755859375,
-      "last_change_pct": -0.6253441806945969,
+      "last_close": 1805.199951171875,
+      "last_change_pct": -0.26519606785220995,
       "trades": 9,
       "win_rate": 44.44444444444444,
       "total_return_pct": -1.6782838333080312,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1941.4595,
-          "high": 1959.9825,
-          "low": 1866.4756,
-          "close": 1874.697
-        },
         {
           "date": "2026-06-30",
           "open": 1883.0177,
@@ -40230,27 +40223,27 @@
           "open": 1825.0,
           "high": 1838.3,
           "low": 1788.2,
-          "close": 1811.6
+          "close": 1810.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1818.0,
+          "high": 1840.7,
+          "low": 1803.2,
+          "close": 1805.2
         }
       ]
     },
     {
       "ticker": "ICICIBANK.NS",
-      "avg_range_pct": 1.7167583988707622,
+      "avg_range_pct": 1.7218213204220953,
       "tier": "low",
-      "last_close": 1640.4000244140625,
-      "last_change_pct": -0.34021722879328675,
+      "last_close": 1634.300048828125,
+      "last_change_pct": -0.47499706922712265,
       "trades": 9,
       "win_rate": 22.22222222222222,
-      "total_return_pct": -4.30943784029991,
+      "total_return_pct": -4.683187958379996,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1378.3796,
-          "high": 1390.2793,
-          "low": 1371.6364,
-          "close": 1375.9996
-        },
         {
           "date": "2026-06-30",
           "open": 1390.2792,
@@ -41123,28 +41116,28 @@
           "date": "2026-12-29",
           "open": 1650.0,
           "high": 1658.8,
-          "low": 1639.8,
-          "close": 1640.4
+          "low": 1637.2,
+          "close": 1642.1
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1647.0,
+          "high": 1659.0,
+          "low": 1629.0,
+          "close": 1634.3
         }
       ]
     },
     {
       "ticker": "INDHOTEL.NS",
-      "avg_range_pct": 2.273606381847949,
+      "avg_range_pct": 2.273752931996801,
       "tier": "low",
-      "last_close": 908.0999755859375,
-      "last_change_pct": 0.8719772936337128,
-      "trades": 12,
-      "win_rate": 41.66666666666667,
-      "total_return_pct": -1.610228713993274,
+      "last_close": 924.9500122070312,
+      "last_change_pct": 1.5312856429232986,
+      "trades": 11,
+      "win_rate": 36.36363636363637,
+      "total_return_pct": -2.035258159261752,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 720.0,
-          "high": 720.25,
-          "low": 704.95,
-          "close": 707.05
-        },
         {
           "date": "2026-06-30",
           "open": 706.05,
@@ -42018,27 +42011,27 @@
           "open": 898.5,
           "high": 914.25,
           "low": 894.5,
-          "close": 908.1
+          "close": 911.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 912.0,
+          "high": 929.0,
+          "low": 908.75,
+          "close": 924.95
         }
       ]
     },
     {
       "ticker": "INDIGO.NS",
-      "avg_range_pct": 2.135546452472944,
+      "avg_range_pct": 2.13657236445933,
       "tier": "low",
-      "last_close": 5299.5,
-      "last_change_pct": 0.12280370300396751,
+      "last_close": 5366.0,
+      "last_change_pct": 1.2452830188679245,
       "trades": 15,
       "win_rate": 26.666666666666668,
       "total_return_pct": -8.19722358306191,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 5400.8999,
-          "high": 5422.5,
-          "low": 5301.0,
-          "close": 5315.2002
-        },
         {
           "date": "2026-06-30",
           "open": 5320.0,
@@ -42911,28 +42904,28 @@
           "date": "2026-12-29",
           "open": 5352.5,
           "high": 5380.0,
-          "low": 5293.5,
-          "close": 5299.5
+          "low": 5285.0,
+          "close": 5300.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5380.5,
+          "high": 5444.5,
+          "low": 5323.5,
+          "close": 5366.0
         }
       ]
     },
     {
       "ticker": "INFY.NS",
-      "avg_range_pct": 2.504583187108159,
+      "avg_range_pct": 2.5054849242643815,
       "tier": "medium",
-      "last_close": 1079.0999755859375,
-      "last_change_pct": -1.2988267271558367,
+      "last_close": 1086.0,
+      "last_change_pct": -0.22967386311437757,
       "trades": 6,
       "win_rate": 50.0,
       "total_return_pct": 2.6499621426047852,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1013.8746,
-          "high": 1023.1619,
-          "low": 1006.0538,
-          "close": 1013.4836
-        },
         {
           "date": "2026-06-30",
           "open": 1006.9337,
@@ -43806,921 +43799,921 @@
           "open": 1091.0,
           "high": 1092.5,
           "low": 1077.1,
-          "close": 1079.1
+          "close": 1088.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1093.9,
+          "high": 1104.0,
+          "low": 1084.3,
+          "close": 1086.0
         }
       ]
     },
     {
       "ticker": "IOC.NS",
-      "avg_range_pct": 1.8564297677086747,
+      "avg_range_pct": 1.8474372118505296,
       "tier": "low",
-      "last_close": 147.0,
-      "last_change_pct": 0.013610200736445782,
-      "trades": 8,
-      "win_rate": 62.5,
-      "total_return_pct": 3.372199258315452,
+      "last_close": 145.67999267578125,
+      "last_change_pct": 1.166661580403646,
+      "trades": 7,
+      "win_rate": 57.14285714285714,
+      "total_return_pct": 2.439495764962096,
       "history": [
         {
-          "date": "2026-06-29",
-          "open": 142.0341,
-          "high": 142.1431,
-          "low": 137.673,
-          "close": 137.9505
-        },
-        {
           "date": "2026-06-30",
-          "open": 138.2776,
-          "high": 138.9912,
-          "low": 137.1576,
-          "close": 138.1487
+          "open": 135.4556,
+          "high": 136.1547,
+          "low": 134.3584,
+          "close": 135.3294
         },
         {
           "date": "2026-07-01",
-          "open": 138.4659,
-          "high": 139.0804,
-          "low": 137.1972,
-          "close": 138.5948
+          "open": 135.6401,
+          "high": 136.2421,
+          "low": 134.3973,
+          "close": 135.7663
         },
         {
           "date": "2026-07-02",
-          "open": 139.0606,
-          "high": 142.4999,
-          "low": 139.0606,
-          "close": 140.3689
+          "open": 136.2226,
+          "high": 139.5918,
+          "low": 136.2226,
+          "close": 137.5043
         },
         {
           "date": "2026-07-03",
-          "open": 141.0628,
-          "high": 141.0628,
-          "low": 139.7643,
-          "close": 140.3095
+          "open": 138.1839,
+          "high": 138.1839,
+          "low": 136.912,
+          "close": 137.446
         },
         {
           "date": "2026-07-06",
-          "open": 140.3491,
-          "high": 142.4801,
-          "low": 139.6751,
-          "close": 140.4284
+          "open": 137.4849,
+          "high": 139.5724,
+          "low": 136.8246,
+          "close": 137.5625
         },
         {
           "date": "2026-07-07",
-          "open": 141.489,
-          "high": 142.8369,
-          "low": 140.5473,
-          "close": 140.924
+          "open": 138.6014,
+          "high": 139.9219,
+          "low": 137.679,
+          "close": 138.048
         },
         {
           "date": "2026-07-08",
-          "open": 138.4659,
-          "high": 139.1102,
-          "low": 135.3933,
-          "close": 136.4142
+          "open": 135.6401,
+          "high": 136.2712,
+          "low": 132.6302,
+          "close": 133.6302
         },
         {
           "date": "2026-07-09",
-          "open": 136.4142,
-          "high": 137.4648,
-          "low": 135.3933,
-          "close": 137.0386
+          "open": 133.6302,
+          "high": 134.6594,
+          "low": 132.6302,
+          "close": 134.2419
         },
         {
           "date": "2026-07-10",
-          "open": 138.1487,
-          "high": 139.3084,
-          "low": 137.4747,
-          "close": 137.7324
+          "open": 135.3294,
+          "high": 136.4654,
+          "low": 134.6691,
+          "close": 134.9216
         },
         {
           "date": "2026-07-13",
-          "open": 135.7897,
-          "high": 138.9317,
-          "low": 135.4131,
-          "close": 138.7137
+          "open": 133.0185,
+          "high": 136.0964,
+          "low": 132.6496,
+          "close": 135.8828
         },
         {
           "date": "2026-07-14",
-          "open": 136.771,
-          "high": 137.4648,
-          "low": 135.4924,
-          "close": 135.8393
+          "open": 133.9798,
+          "high": 134.6594,
+          "low": 132.7272,
+          "close": 133.0671
         },
         {
           "date": "2026-07-15",
-          "open": 136.6818,
-          "high": 139.2588,
-          "low": 135.9483,
-          "close": 139.0011
+          "open": 133.8924,
+          "high": 136.4168,
+          "low": 133.1739,
+          "close": 136.1644
         },
         {
           "date": "2026-07-16",
-          "open": 139.2588,
-          "high": 142.1233,
-          "low": 138.1091,
-          "close": 140.5473
+          "open": 136.4168,
+          "high": 139.2228,
+          "low": 135.2905,
+          "close": 137.679
         },
         {
           "date": "2026-07-17",
-          "open": 140.4482,
-          "high": 141.0429,
-          "low": 138.9516,
-          "close": 140.4383
+          "open": 137.5819,
+          "high": 138.1645,
+          "low": 136.1158,
+          "close": 137.5722
         },
         {
           "date": "2026-07-20",
-          "open": 138.9516,
-          "high": 141.8854,
-          "low": 138.5353,
-          "close": 141.152
+          "open": 136.1158,
+          "high": 138.9898,
+          "low": 135.708,
+          "close": 138.2713
         },
         {
           "date": "2026-07-21",
-          "open": 141.7268,
-          "high": 142.718,
-          "low": 140.9735,
-          "close": 142.0341
+          "open": 138.8345,
+          "high": 139.8054,
+          "low": 138.0965,
+          "close": 139.1355
         },
         {
           "date": "2026-07-22",
-          "open": 141.1916,
-          "high": 141.9052,
-          "low": 139.8238,
-          "close": 140.7753
+          "open": 138.3101,
+          "high": 139.0092,
+          "low": 136.9703,
+          "close": 137.9023
         },
         {
           "date": "2026-07-23",
-          "open": 138.9615,
-          "high": 141.0727,
-          "low": 137.6135,
-          "close": 138.684
+          "open": 136.1255,
+          "high": 138.1936,
+          "low": 134.8051,
+          "close": 135.8537
         },
         {
           "date": "2026-07-24",
-          "open": 137.6234,
-          "high": 137.6631,
-          "low": 135.5717,
-          "close": 137.2468
+          "open": 134.8148,
+          "high": 134.8536,
+          "low": 132.8049,
+          "close": 134.4458
         },
         {
           "date": "2026-07-27",
-          "open": 139.2588,
-          "high": 140.7456,
-          "low": 138.674,
-          "close": 140.2698
+          "open": 136.4168,
+          "high": 137.8732,
+          "low": 135.844,
+          "close": 137.4072
         },
         {
           "date": "2026-07-28",
-          "open": 140.7456,
-          "high": 141.6872,
-          "low": 139.7841,
-          "close": 140.0319
+          "open": 137.8732,
+          "high": 138.7956,
+          "low": 136.9314,
+          "close": 137.1741
         },
         {
           "date": "2026-07-29",
-          "open": 140.1013,
-          "high": 140.5176,
-          "low": 138.3172,
-          "close": 138.8723
+          "open": 137.2421,
+          "high": 137.6499,
+          "low": 135.4944,
+          "close": 136.0381
         },
         {
           "date": "2026-07-30",
-          "open": 138.7632,
-          "high": 139.6454,
-          "low": 138.1487,
-          "close": 138.7038
+          "open": 135.9313,
+          "high": 136.7955,
+          "low": 135.3294,
+          "close": 135.8731
         },
         {
           "date": "2026-07-31",
-          "open": 138.9615,
-          "high": 139.4472,
-          "low": 137.6333,
-          "close": 138.9317
+          "open": 136.1255,
+          "high": 136.6013,
+          "low": 134.8245,
+          "close": 136.0964
         },
         {
           "date": "2026-08-03",
-          "open": 141.261,
-          "high": 143.9173,
-          "low": 141.1222,
-          "close": 142.4306
+          "open": 138.3781,
+          "high": 140.9802,
+          "low": 138.2422,
+          "close": 139.5238
         },
         {
           "date": "2026-08-04",
-          "open": 142.2026,
-          "high": 142.5495,
-          "low": 140.3491,
-          "close": 140.3491
+          "open": 139.3005,
+          "high": 139.6403,
+          "low": 137.4848,
+          "close": 137.4848
         },
         {
           "date": "2026-08-05",
-          "open": 142.6189,
-          "high": 143.3226,
-          "low": 141.6773,
-          "close": 142.7279
+          "open": 139.7083,
+          "high": 140.3977,
+          "low": 138.7859,
+          "close": 139.8151
         },
         {
           "date": "2026-08-06",
-          "open": 142.7279,
-          "high": 143.4713,
-          "low": 141.0429,
-          "close": 141.3997
+          "open": 139.8151,
+          "high": 140.5433,
+          "low": 138.1645,
+          "close": 138.5141
         },
         {
           "date": "2026-08-07",
-          "open": 140.7357,
-          "high": 142.1332,
-          "low": 140.5573,
-          "close": 142.1134
+          "open": 137.8635,
+          "high": 139.2325,
+          "low": 137.6887,
+          "close": 139.2131
         },
         {
           "date": "2026-08-10",
-          "open": 141.7367,
-          "high": 141.7466,
-          "low": 140.25,
-          "close": 140.7456
+          "open": 138.8442,
+          "high": 138.8539,
+          "low": 137.3877,
+          "close": 137.8732
         },
         {
           "date": "2026-08-11",
-          "open": 140.25,
-          "high": 140.3491,
-          "low": 138.1685,
-          "close": 138.7632
+          "open": 137.3877,
+          "high": 137.4848,
+          "low": 135.3488,
+          "close": 135.9313
         },
         {
           "date": "2026-08-12",
-          "open": 139.3877,
-          "high": 140.7951,
-          "low": 138.0595,
-          "close": 139.358
+          "open": 136.543,
+          "high": 137.9218,
+          "low": 135.242,
+          "close": 136.5139
         },
         {
           "date": "2026-08-13",
-          "open": 139.6553,
-          "high": 140.2996,
-          "low": 138.5749,
-          "close": 140.25
+          "open": 136.8052,
+          "high": 137.4363,
+          "low": 135.7469,
+          "close": 137.3878
         },
         {
           "date": "2026-08-14",
-          "open": 140.85,
-          "high": 140.85,
-          "low": 138.82,
-          "close": 139.4
+          "open": 137.9755,
+          "high": 137.9755,
+          "low": 135.9869,
+          "close": 136.5551
         },
         {
           "date": "2026-08-17",
-          "open": 139.2,
-          "high": 139.8,
-          "low": 138.12,
-          "close": 138.61
+          "open": 136.3592,
+          "high": 136.9469,
+          "low": 135.3012,
+          "close": 135.7812
         },
         {
           "date": "2026-08-18",
-          "open": 138.12,
-          "high": 139.2,
-          "low": 137.75,
-          "close": 137.8
+          "open": 135.3012,
+          "high": 136.3592,
+          "low": 134.9388,
+          "close": 134.9878
         },
         {
           "date": "2026-08-19",
-          "open": 137.5,
-          "high": 138.1,
-          "low": 136.25,
-          "close": 136.3
+          "open": 134.6939,
+          "high": 135.2816,
+          "low": 133.4694,
+          "close": 133.5184
         },
         {
           "date": "2026-08-20",
-          "open": 137.0,
-          "high": 137.12,
-          "low": 135.28,
-          "close": 135.9
+          "open": 134.2041,
+          "high": 134.3216,
+          "low": 132.5192,
+          "close": 133.1265
         },
         {
           "date": "2026-08-21",
-          "open": 135.5,
-          "high": 136.58,
-          "low": 135.27,
-          "close": 135.9
+          "open": 132.7347,
+          "high": 133.7927,
+          "low": 132.5094,
+          "close": 133.1265
         },
         {
           "date": "2026-08-24",
-          "open": 136.0,
-          "high": 138.5,
-          "low": 135.95,
-          "close": 138.5
+          "open": 133.2245,
+          "high": 135.6735,
+          "low": 133.1755,
+          "close": 135.6735
         },
         {
           "date": "2026-08-25",
-          "open": 138.0,
-          "high": 139.0,
-          "low": 137.0,
-          "close": 139.0
+          "open": 135.1837,
+          "high": 136.1633,
+          "low": 134.2041,
+          "close": 136.1633
         },
         {
           "date": "2026-08-26",
-          "open": 140.0,
-          "high": 141.15,
-          "low": 138.5,
-          "close": 139.48
+          "open": 137.1429,
+          "high": 138.2694,
+          "low": 135.6735,
+          "close": 136.6335
         },
         {
           "date": "2026-08-27",
-          "open": 139.37,
-          "high": 139.48,
-          "low": 136.69,
-          "close": 137.57
+          "open": 136.5257,
+          "high": 136.6335,
+          "low": 133.9004,
+          "close": 134.7625
         },
         {
           "date": "2026-08-28",
-          "open": 137.57,
-          "high": 137.57,
-          "low": 136.23,
-          "close": 137.1
+          "open": 134.7625,
+          "high": 134.7625,
+          "low": 133.4498,
+          "close": 134.302
         },
         {
           "date": "2026-08-31",
-          "open": 136.11,
-          "high": 139.13,
-          "low": 134.32,
-          "close": 139.13
+          "open": 133.3322,
+          "high": 136.2906,
+          "low": 131.5788,
+          "close": 136.2906
         },
         {
           "date": "2026-09-01",
-          "open": 136.34,
-          "high": 137.9,
-          "low": 135.15,
-          "close": 136.53
+          "open": 133.5575,
+          "high": 135.0857,
+          "low": 132.3918,
+          "close": 133.7437
         },
         {
           "date": "2026-09-02",
-          "open": 135.0,
-          "high": 137.0,
-          "low": 134.35,
-          "close": 137.0
+          "open": 132.2449,
+          "high": 134.2041,
+          "low": 131.6082,
+          "close": 134.2041
         },
         {
           "date": "2026-09-03",
-          "open": 136.3,
-          "high": 137.8,
-          "low": 136.25,
-          "close": 137.8
+          "open": 133.5184,
+          "high": 134.9878,
+          "low": 133.4694,
+          "close": 134.9878
         },
         {
           "date": "2026-09-04",
-          "open": 137.0,
-          "high": 137.76,
-          "low": 136.87,
-          "close": 137.6
+          "open": 134.2041,
+          "high": 134.9486,
+          "low": 134.0767,
+          "close": 134.7918
         },
         {
           "date": "2026-09-07",
-          "open": 137.0,
-          "high": 137.5,
-          "low": 135.15,
-          "close": 135.15
+          "open": 134.2041,
+          "high": 134.6939,
+          "low": 132.3918,
+          "close": 132.3918
         },
         {
           "date": "2026-09-08",
-          "open": 134.88,
-          "high": 135.65,
-          "low": 133.02,
-          "close": 134.35
+          "open": 132.1274,
+          "high": 132.8816,
+          "low": 130.3053,
+          "close": 131.6082
         },
         {
           "date": "2026-09-09",
-          "open": 133.3,
-          "high": 136.14,
-          "low": 133.06,
-          "close": 135.6
+          "open": 130.5796,
+          "high": 133.3616,
+          "low": 130.3445,
+          "close": 132.8327
         },
         {
           "date": "2026-09-10",
-          "open": 134.31,
-          "high": 136.15,
-          "low": 134.31,
-          "close": 134.94
+          "open": 131.569,
+          "high": 133.3714,
+          "low": 131.569,
+          "close": 132.1861
         },
         {
           "date": "2026-09-11",
-          "open": 134.0,
-          "high": 136.16,
-          "low": 133.25,
-          "close": 135.11
+          "open": 131.2653,
+          "high": 133.3812,
+          "low": 130.5306,
+          "close": 132.3527
         },
         {
           "date": "2026-09-15",
-          "open": 135.5,
-          "high": 135.69,
-          "low": 132.03,
-          "close": 132.03
+          "open": 132.7347,
+          "high": 132.9208,
+          "low": 129.3355,
+          "close": 129.3355
         },
         {
           "date": "2026-09-16",
-          "open": 132.79,
-          "high": 134.97,
-          "low": 131.7,
-          "close": 134.75
+          "open": 130.08,
+          "high": 132.2155,
+          "low": 129.0122,
+          "close": 132.0
         },
         {
           "date": "2026-09-17",
-          "open": 134.9,
-          "high": 135.33,
-          "low": 134.0,
-          "close": 134.27
+          "open": 132.1469,
+          "high": 132.5682,
+          "low": 131.2653,
+          "close": 131.5298
         },
         {
           "date": "2026-09-18",
-          "open": 135.02,
-          "high": 137.0,
-          "low": 134.6,
-          "close": 137.0
+          "open": 132.2645,
+          "high": 134.2041,
+          "low": 131.8531,
+          "close": 134.2041
         },
         {
           "date": "2026-09-21",
-          "open": 136.9,
-          "high": 137.71,
-          "low": 136.34,
-          "close": 136.53
+          "open": 134.1061,
+          "high": 134.8996,
+          "low": 133.5575,
+          "close": 133.7437
         },
         {
           "date": "2026-09-22",
-          "open": 137.53,
-          "high": 139.3,
-          "low": 136.8,
-          "close": 137.8
+          "open": 134.7233,
+          "high": 136.4572,
+          "low": 134.0082,
+          "close": 134.9878
         },
         {
           "date": "2026-09-23",
-          "open": 138.5,
-          "high": 138.75,
-          "low": 137.1,
-          "close": 138.15
+          "open": 135.6735,
+          "high": 135.9184,
+          "low": 134.3021,
+          "close": 135.3306
         },
         {
           "date": "2026-09-24",
-          "open": 136.5,
-          "high": 137.5,
-          "low": 135.51,
-          "close": 136.27
+          "open": 133.7143,
+          "high": 134.6939,
+          "low": 132.7445,
+          "close": 133.489
         },
         {
           "date": "2026-09-25",
-          "open": 136.5,
-          "high": 137.06,
-          "low": 135.33,
-          "close": 135.7
+          "open": 133.7143,
+          "high": 134.2628,
+          "low": 132.5682,
+          "close": 132.9306
         },
         {
           "date": "2026-09-28",
-          "open": 135.02,
-          "high": 135.58,
-          "low": 133.04,
-          "close": 133.32
+          "open": 132.2645,
+          "high": 132.8131,
+          "low": 130.3249,
+          "close": 130.5992
         },
         {
           "date": "2026-09-29",
-          "open": 133.32,
-          "high": 134.31,
-          "low": 131.02,
-          "close": 131.33
+          "open": 130.5992,
+          "high": 131.569,
+          "low": 128.3461,
+          "close": 128.6498
         },
         {
           "date": "2026-09-30",
-          "open": 133.3,
-          "high": 135.99,
-          "low": 133.14,
-          "close": 134.93
+          "open": 130.5796,
+          "high": 133.2147,
+          "low": 130.4229,
+          "close": 132.1763
         },
         {
           "date": "2026-10-01",
-          "open": 134.0,
-          "high": 134.1,
-          "low": 131.2,
-          "close": 131.34
+          "open": 131.2653,
+          "high": 131.3633,
+          "low": 128.5224,
+          "close": 128.6596
         },
         {
           "date": "2026-10-05",
-          "open": 132.48,
-          "high": 134.35,
-          "low": 129.8,
-          "close": 130.5
+          "open": 129.7763,
+          "high": 131.6082,
+          "low": 127.151,
+          "close": 127.8367
         },
         {
           "date": "2026-10-06",
-          "open": 131.0,
-          "high": 131.6,
-          "low": 129.55,
-          "close": 131.6
+          "open": 128.3265,
+          "high": 128.9143,
+          "low": 126.9061,
+          "close": 128.9143
         },
         {
           "date": "2026-10-07",
-          "open": 130.6,
-          "high": 131.19,
-          "low": 129.7,
-          "close": 130.0
+          "open": 127.9347,
+          "high": 128.5127,
+          "low": 127.0531,
+          "close": 127.3469
         },
         {
           "date": "2026-10-08",
-          "open": 130.3,
-          "high": 130.31,
-          "low": 125.27,
-          "close": 126.25
+          "open": 127.6408,
+          "high": 127.6506,
+          "low": 122.7135,
+          "close": 123.6735
         },
         {
           "date": "2026-10-09",
-          "open": 126.05,
-          "high": 127.13,
-          "low": 125.64,
-          "close": 126.35
+          "open": 123.4776,
+          "high": 124.5355,
+          "low": 123.0759,
+          "close": 123.7714
         },
         {
           "date": "2026-10-12",
-          "open": 127.4,
-          "high": 128.2,
-          "low": 125.35,
-          "close": 125.35
+          "open": 124.8,
+          "high": 125.5837,
+          "low": 122.7918,
+          "close": 122.7918
         },
         {
           "date": "2026-10-13",
-          "open": 125.85,
-          "high": 126.21,
-          "low": 125.0,
-          "close": 126.14
+          "open": 123.2816,
+          "high": 123.6343,
+          "low": 122.449,
+          "close": 123.5657
         },
         {
           "date": "2026-10-14",
-          "open": 125.5,
-          "high": 127.8,
-          "low": 124.92,
-          "close": 127.8
+          "open": 122.9388,
+          "high": 125.1918,
+          "low": 122.3706,
+          "close": 125.1918
         },
         {
           "date": "2026-10-15",
-          "open": 127.9,
-          "high": 129.15,
-          "low": 126.51,
-          "close": 128.83
+          "open": 125.2898,
+          "high": 126.5143,
+          "low": 123.9282,
+          "close": 126.2008
         },
         {
           "date": "2026-10-16",
-          "open": 128.36,
-          "high": 130.38,
-          "low": 126.81,
-          "close": 130.38
+          "open": 125.7404,
+          "high": 127.7192,
+          "low": 124.222,
+          "close": 127.7192
         },
         {
           "date": "2026-10-19",
-          "open": 129.9,
-          "high": 130.83,
-          "low": 129.36,
-          "close": 130.25
+          "open": 127.249,
+          "high": 128.16,
+          "low": 126.72,
+          "close": 127.5918
         },
         {
           "date": "2026-10-21",
-          "open": 130.1,
-          "high": 131.6,
-          "low": 128.93,
-          "close": 129.61
+          "open": 127.4449,
+          "high": 128.9143,
+          "low": 126.2988,
+          "close": 126.9649
         },
         {
           "date": "2026-10-22",
-          "open": 129.0,
-          "high": 130.98,
-          "low": 127.75,
-          "close": 130.98
+          "open": 126.3673,
+          "high": 128.3069,
+          "low": 125.1429,
+          "close": 128.3069
         },
         {
           "date": "2026-10-23",
-          "open": 130.0,
-          "high": 130.31,
-          "low": 126.5,
-          "close": 129.09
+          "open": 127.3469,
+          "high": 127.6506,
+          "low": 123.9184,
+          "close": 126.4555
         },
         {
           "date": "2026-10-26",
-          "open": 129.0,
-          "high": 130.85,
-          "low": 127.61,
-          "close": 130.85
+          "open": 126.3673,
+          "high": 128.1796,
+          "low": 125.0057,
+          "close": 128.1796
         },
         {
           "date": "2026-10-27",
-          "open": 130.49,
-          "high": 131.99,
-          "low": 129.6,
-          "close": 131.75
+          "open": 127.8269,
+          "high": 129.2963,
+          "low": 126.9551,
+          "close": 129.0612
         },
         {
           "date": "2026-10-28",
-          "open": 131.2,
-          "high": 131.2,
-          "low": 129.2,
-          "close": 130.15
+          "open": 128.5224,
+          "high": 128.5224,
+          "low": 126.5633,
+          "close": 127.4939
         },
         {
           "date": "2026-10-29",
-          "open": 129.5,
-          "high": 130.78,
-          "low": 128.88,
-          "close": 130.41
+          "open": 126.8571,
+          "high": 128.111,
+          "low": 126.2498,
+          "close": 127.7486
         },
         {
           "date": "2026-10-30",
-          "open": 130.0,
-          "high": 130.15,
-          "low": 128.12,
-          "close": 130.15
+          "open": 127.3469,
+          "high": 127.4939,
+          "low": 125.5053,
+          "close": 127.4939
         },
         {
           "date": "2026-11-02",
-          "open": 133.38,
-          "high": 136.4,
-          "low": 132.51,
-          "close": 134.59
+          "open": 130.658,
+          "high": 133.6163,
+          "low": 129.8057,
+          "close": 131.8433
         },
         {
           "date": "2026-11-03",
-          "open": 136.23,
-          "high": 138.9,
-          "low": 135.95,
-          "close": 138.67
+          "open": 133.4498,
+          "high": 136.0653,
+          "low": 133.1755,
+          "close": 135.84
         },
         {
           "date": "2026-11-04",
-          "open": 138.67,
-          "high": 142.03,
-          "low": 137.61,
-          "close": 142.03
+          "open": 135.84,
+          "high": 139.1314,
+          "low": 134.8016,
+          "close": 139.1314
         },
         {
           "date": "2026-11-05",
-          "open": 146.1,
-          "high": 147.31,
-          "low": 144.2,
-          "close": 144.5
+          "open": 143.1184,
+          "high": 144.3037,
+          "low": 141.2571,
+          "close": 141.551
         },
         {
           "date": "2026-11-06",
-          "open": 143.0,
-          "high": 146.49,
-          "low": 142.31,
-          "close": 146.25
+          "open": 140.0816,
+          "high": 143.5004,
+          "low": 139.4057,
+          "close": 143.2653
         },
         {
           "date": "2026-11-09",
-          "open": 145.61,
-          "high": 149.08,
-          "low": 145.61,
-          "close": 146.85
+          "open": 142.6384,
+          "high": 146.0376,
+          "low": 142.6384,
+          "close": 143.8531
         },
         {
           "date": "2026-11-11",
-          "open": 149.01,
-          "high": 150.05,
-          "low": 146.85,
-          "close": 148.38
+          "open": 145.969,
+          "high": 146.9878,
+          "low": 143.8531,
+          "close": 145.3518
         },
         {
           "date": "2026-11-12",
-          "open": 148.35,
-          "high": 148.35,
-          "low": 145.05,
-          "close": 146.17
+          "open": 145.3225,
+          "high": 145.3225,
+          "low": 142.0898,
+          "close": 143.1869
         },
         {
           "date": "2026-11-13",
-          "open": 145.38,
-          "high": 145.38,
-          "low": 143.24,
-          "close": 144.04
+          "open": 142.4131,
+          "high": 142.4131,
+          "low": 140.3167,
+          "close": 141.1004
         },
         {
           "date": "2026-11-16",
-          "open": 144.04,
-          "high": 144.48,
-          "low": 142.26,
-          "close": 144.03
+          "open": 141.1004,
+          "high": 141.5314,
+          "low": 139.3567,
+          "close": 141.0906
         },
         {
           "date": "2026-11-17",
-          "open": 144.1,
-          "high": 146.62,
-          "low": 143.7,
-          "close": 145.56
+          "open": 141.1592,
+          "high": 143.6278,
+          "low": 140.7673,
+          "close": 142.5894
         },
         {
           "date": "2026-11-18",
-          "open": 145.0,
-          "high": 145.96,
-          "low": 143.09,
-          "close": 143.82
+          "open": 142.0408,
+          "high": 142.9812,
+          "low": 140.1698,
+          "close": 140.8849
         },
         {
           "date": "2026-11-19",
-          "open": 144.02,
-          "high": 147.8,
-          "low": 143.92,
-          "close": 147.8
+          "open": 141.0808,
+          "high": 144.7837,
+          "low": 140.9829,
+          "close": 144.7837
         },
         {
           "date": "2026-11-20",
-          "open": 147.0,
-          "high": 150.5,
-          "low": 145.44,
-          "close": 150.5
+          "open": 144.0,
+          "high": 147.4286,
+          "low": 142.4718,
+          "close": 147.4286
         },
         {
           "date": "2026-11-23",
-          "open": 150.95,
-          "high": 151.84,
-          "low": 145.0,
-          "close": 145.0
+          "open": 147.8694,
+          "high": 148.7412,
+          "low": 142.0408,
+          "close": 142.0408
         },
         {
           "date": "2026-11-25",
-          "open": 146.86,
-          "high": 147.79,
-          "low": 145.6,
-          "close": 147.79
+          "open": 143.8629,
+          "high": 144.7739,
+          "low": 142.6286,
+          "close": 144.7739
         },
         {
           "date": "2026-11-26",
-          "open": 146.1,
-          "high": 146.11,
-          "low": 144.18,
-          "close": 144.42
+          "open": 143.1184,
+          "high": 143.1282,
+          "low": 141.2375,
+          "close": 141.4727
         },
         {
           "date": "2026-11-27",
-          "open": 144.0,
-          "high": 144.89,
-          "low": 143.2,
-          "close": 144.21
+          "open": 141.0612,
+          "high": 141.9331,
+          "low": 140.2776,
+          "close": 141.267
         },
         {
           "date": "2026-11-30",
-          "open": 144.38,
-          "high": 144.9,
-          "low": 142.91,
-          "close": 142.91
+          "open": 141.4335,
+          "high": 141.9428,
+          "low": 139.9935,
+          "close": 139.9935
         },
         {
           "date": "2026-12-01",
-          "open": 143.85,
-          "high": 146.18,
-          "low": 143.31,
-          "close": 143.59
+          "open": 140.9143,
+          "high": 143.1967,
+          "low": 140.3853,
+          "close": 140.6596
         },
         {
           "date": "2026-12-02",
-          "open": 143.05,
-          "high": 143.3,
-          "low": 140.51,
-          "close": 141.14
+          "open": 140.1306,
+          "high": 140.3755,
+          "low": 137.6425,
+          "close": 138.2596
         },
         {
           "date": "2026-12-03",
-          "open": 141.1,
-          "high": 142.41,
-          "low": 140.62,
-          "close": 141.96
+          "open": 138.2204,
+          "high": 139.5037,
+          "low": 137.7502,
+          "close": 139.0629
         },
         {
           "date": "2026-12-04",
-          "open": 142.7,
-          "high": 144.53,
-          "low": 141.78,
-          "close": 144.31
+          "open": 139.7878,
+          "high": 141.5804,
+          "low": 138.8865,
+          "close": 141.3649
         },
         {
           "date": "2026-12-07",
-          "open": 145.3,
-          "high": 145.88,
-          "low": 143.16,
-          "close": 145.0
+          "open": 142.3347,
+          "high": 142.9029,
+          "low": 140.2384,
+          "close": 142.0408
         },
         {
           "date": "2026-12-08",
-          "open": 146.0,
-          "high": 148.15,
-          "low": 145.76,
-          "close": 147.7
+          "open": 143.0204,
+          "high": 145.1265,
+          "low": 142.7853,
+          "close": 144.6857
         },
         {
           "date": "2026-12-09",
-          "open": 147.7,
-          "high": 149.0,
-          "low": 147.0,
-          "close": 148.76
+          "open": 144.6857,
+          "high": 145.9592,
+          "low": 144.0,
+          "close": 145.7241
         },
         {
           "date": "2026-12-10",
-          "open": 149.7,
-          "high": 149.7,
-          "low": 145.16,
-          "close": 145.87
+          "open": 146.6449,
+          "high": 146.6449,
+          "low": 142.1975,
+          "close": 142.8931
         },
         {
           "date": "2026-12-11",
-          "open": 145.47,
-          "high": 148.38,
-          "low": 145.3,
-          "close": 146.87
+          "open": 142.5012,
+          "high": 145.3518,
+          "low": 142.3347,
+          "close": 143.8727
         },
         {
           "date": "2026-12-14",
-          "open": 148.41,
-          "high": 149.69,
-          "low": 145.25,
-          "close": 145.98
+          "open": 145.3812,
+          "high": 146.6351,
+          "low": 142.2857,
+          "close": 143.0008
         },
         {
           "date": "2026-12-15",
-          "open": 145.98,
-          "high": 147.15,
-          "low": 144.6,
-          "close": 146.05
+          "open": 143.0008,
+          "high": 144.1469,
+          "low": 141.649,
+          "close": 143.0694
         },
         {
           "date": "2026-12-16",
-          "open": 145.9,
-          "high": 146.22,
-          "low": 142.94,
-          "close": 142.94
+          "open": 142.9224,
+          "high": 143.2359,
+          "low": 140.0229,
+          "close": 140.0229
         },
         {
           "date": "2026-12-17",
-          "open": 142.0,
-          "high": 143.29,
-          "low": 141.1,
-          "close": 142.42
+          "open": 139.102,
+          "high": 140.3657,
+          "low": 138.2204,
+          "close": 139.5135
         },
         {
           "date": "2026-12-18",
-          "open": 142.5,
-          "high": 146.05,
-          "low": 141.9,
-          "close": 145.0
+          "open": 139.5918,
+          "high": 143.0694,
+          "low": 139.0041,
+          "close": 142.0408
         },
         {
           "date": "2026-12-21",
-          "open": 144.27,
-          "high": 145.69,
-          "low": 144.0,
-          "close": 144.0
+          "open": 141.3257,
+          "high": 142.7167,
+          "low": 141.0612,
+          "close": 141.0612
         },
         {
           "date": "2026-12-22",
-          "open": 143.95,
-          "high": 145.12,
-          "low": 142.76,
-          "close": 145.09
+          "open": 141.0122,
+          "high": 142.1584,
+          "low": 139.8465,
+          "close": 142.129
         },
         {
           "date": "2026-12-23",
-          "open": 144.45,
-          "high": 146.77,
-          "low": 144.16,
-          "close": 146.14
+          "open": 141.502,
+          "high": 143.7747,
+          "low": 141.218,
+          "close": 143.1575
         },
         {
           "date": "2026-12-24",
-          "open": 146.7,
-          "high": 146.89,
-          "low": 145.5,
-          "close": 146.69
+          "open": 143.7061,
+          "high": 143.8923,
+          "low": 142.5306,
+          "close": 143.6963
         },
         {
           "date": "2026-12-28",
-          "open": 146.8,
-          "high": 147.15,
-          "low": 146.11,
-          "close": 146.98
+          "open": 143.8041,
+          "high": 144.1469,
+          "low": 143.1282,
+          "close": 143.9804
         },
         {
           "date": "2026-12-29",
-          "open": 146.94,
-          "high": 147.58,
-          "low": 146.45,
-          "close": 147.0
+          "open": 143.9412,
+          "high": 144.5682,
+          "low": 143.4612,
+          "close": 144.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 144.1,
+          "high": 147.17,
+          "low": 144.1,
+          "close": 145.68
         }
       ]
     },
     {
       "ticker": "IRFC.NS",
-      "avg_range_pct": 2.1887253796901422,
+      "avg_range_pct": 2.211603340232187,
       "tier": "low",
-      "last_close": 75.27999877929688,
-      "last_change_pct": -1.9664046337120675,
-      "trades": 16,
-      "win_rate": 37.5,
-      "total_return_pct": -4.927045714067377,
+      "last_close": 74.43000030517578,
+      "last_change_pct": -1.3126463641007744,
+      "trades": 15,
+      "win_rate": 33.33333333333333,
+      "total_return_pct": -5.415276405791289,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 90.429,
-          "high": 90.8131,
-          "low": 89.0006,
-          "close": 89.2567
-        },
         {
           "date": "2026-06-30",
           "open": 89.5917,
@@ -45594,27 +45587,27 @@
           "open": 76.4,
           "high": 76.75,
           "low": 75.1,
-          "close": 75.28
+          "close": 75.42
+        },
+        {
+          "date": "2026-12-30",
+          "open": 76.0,
+          "high": 77.8,
+          "low": 74.14,
+          "close": 74.43
         }
       ]
     },
     {
       "ticker": "ITC.NS",
-      "avg_range_pct": 1.89825952420881,
+      "avg_range_pct": 1.9103744020681979,
       "tier": "low",
-      "last_close": 297.0,
-      "last_change_pct": -0.06729885559086732,
+      "last_close": 294.75,
+      "last_change_pct": -1.1071927287784304,
       "trades": 7,
       "win_rate": 28.57142857142857,
       "total_return_pct": -2.821182322327685,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 290.45,
-          "high": 291.9,
-          "low": 289.35,
-          "close": 290.7
-        },
         {
           "date": "2026-06-30",
           "open": 291.5,
@@ -46488,27 +46481,27 @@
           "open": 297.2,
           "high": 298.9,
           "low": 294.55,
-          "close": 297.0
+          "close": 298.05
+        },
+        {
+          "date": "2026-12-30",
+          "open": 297.8,
+          "high": 301.6,
+          "low": 294.5,
+          "close": 294.75
         }
       ]
     },
     {
       "ticker": "JINDALSTEL.NS",
-      "avg_range_pct": 2.4236694429586674,
+      "avg_range_pct": 2.4313852181643236,
       "tier": "low",
-      "last_close": 1085.0999755859375,
-      "last_change_pct": -0.7409418173916481,
+      "last_close": 1072.5999755859375,
+      "last_change_pct": -1.650467669443078,
       "trades": 12,
       "win_rate": 50.0,
-      "total_return_pct": -3.5558382307817347,
+      "total_return_pct": -4.186829067100392,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1057.706,
-          "high": 1079.3673,
-          "low": 1054.7114,
-          "close": 1066.1908
-        },
         {
           "date": "2026-06-30",
           "open": 1066.8896,
@@ -47381,28 +47374,28 @@
           "date": "2026-12-29",
           "open": 1093.5,
           "high": 1096.5,
-          "low": 1083.5,
-          "close": 1085.1
+          "low": 1083.3,
+          "close": 1090.6
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1093.0,
+          "high": 1105.6,
+          "low": 1070.5,
+          "close": 1072.6
         }
       ]
     },
     {
       "ticker": "JIOFIN.NS",
-      "avg_range_pct": 2.090032265981425,
+      "avg_range_pct": 2.121529816364736,
       "tier": "low",
-      "last_close": 200.9600067138672,
-      "last_change_pct": -1.3935212440450107,
-      "trades": 14,
-      "win_rate": 14.285714285714285,
-      "total_return_pct": -12.128714886308579,
+      "last_close": 194.9600067138672,
+      "last_change_pct": -3.298444460270953,
+      "trades": 13,
+      "win_rate": 7.6923076923076925,
+      "total_return_pct": -12.777509633010364,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 238.4416,
-          "high": 238.6411,
-          "low": 235.3688,
-          "close": 236.157
-        },
         {
           "date": "2026-06-30",
           "open": 236.4463,
@@ -48276,27 +48269,27 @@
           "open": 203.8,
           "high": 203.95,
           "low": 200.38,
-          "close": 200.96
+          "close": 201.61
+        },
+        {
+          "date": "2026-12-30",
+          "open": 202.5,
+          "high": 204.85,
+          "low": 194.4,
+          "close": 194.96
         }
       ]
     },
     {
       "ticker": "JSWSTEEL.NS",
-      "avg_range_pct": 2.0551396145770258,
+      "avg_range_pct": 2.0685026839349847,
       "tier": "low",
-      "last_close": 1304.199951171875,
-      "last_change_pct": -0.4351533045231621,
+      "last_close": 1291.300048828125,
+      "last_change_pct": -2.0926510785530636,
       "trades": 10,
       "win_rate": 50.0,
       "total_return_pct": 0.025600301397586067,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1231.924,
-          "high": 1243.5571,
-          "low": 1219.5948,
-          "close": 1225.3617
-        },
         {
           "date": "2026-06-30",
           "open": 1224.964,
@@ -49168,29 +49161,29 @@
         {
           "date": "2026-12-29",
           "open": 1310.4,
-          "high": 1312.6,
+          "high": 1320.0,
           "low": 1298.9,
-          "close": 1304.2
+          "close": 1318.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1312.0,
+          "high": 1326.9,
+          "low": 1287.0,
+          "close": 1291.3
         }
       ]
     },
     {
       "ticker": "KOTAKBANK.NS",
-      "avg_range_pct": 1.985717106442146,
+      "avg_range_pct": 1.9777791568482146,
       "tier": "low",
-      "last_close": 514.0,
-      "last_change_pct": -0.5321722302854378,
+      "last_close": 519.0499877929688,
+      "last_change_pct": 0.5910829056140988,
       "trades": 6,
       "win_rate": 16.666666666666664,
       "total_return_pct": -0.5278805178734567,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 401.8063,
-          "high": 404.1523,
-          "low": 393.4208,
-          "close": 394.8184
-        },
         {
           "date": "2026-06-30",
           "open": 394.8184,
@@ -50064,27 +50057,27 @@
           "open": 520.6,
           "high": 520.6,
           "low": 512.1,
-          "close": 514.0
+          "close": 516.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 517.6,
+          "high": 525.2,
+          "low": 516.25,
+          "close": 519.05
         }
       ]
     },
     {
       "ticker": "LODHA.NS",
-      "avg_range_pct": 3.588238816701033,
+      "avg_range_pct": 3.5886009970184896,
       "tier": "high",
-      "last_close": 1188.4000244140625,
-      "last_change_pct": -1.2956790353768688,
-      "trades": 32,
-      "win_rate": 34.375,
+      "last_close": 1223.0,
+      "last_change_pct": 1.9166666666666665,
+      "trades": 33,
+      "win_rate": 33.33333333333333,
       "total_return_pct": -2.19670223490884,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 943.6847,
-          "high": 952.5536,
-          "low": 927.7407,
-          "close": 936.2608
-        },
         {
           "date": "2026-06-30",
           "open": 943.6847,
@@ -50958,27 +50951,27 @@
           "open": 1198.0,
           "high": 1204.1,
           "low": 1181.0,
-          "close": 1188.4
+          "close": 1200.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1200.0,
+          "high": 1226.6,
+          "low": 1193.4,
+          "close": 1223.0
         }
       ]
     },
     {
       "ticker": "LT.NS",
-      "avg_range_pct": 1.64637917578296,
+      "avg_range_pct": 1.6426226766196586,
       "tier": "low",
-      "last_close": 4176.5,
-      "last_change_pct": -1.0308056872037916,
+      "last_close": 4185.89990234375,
+      "last_change_pct": -0.02627412601504657,
       "trades": 12,
       "win_rate": 41.66666666666667,
       "total_return_pct": -1.355287846181768,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 4225.0,
-          "high": 4252.0,
-          "low": 4157.7998,
-          "close": 4165.2002
-        },
         {
           "date": "2026-06-30",
           "open": 4183.0,
@@ -51851,28 +51844,28 @@
           "date": "2026-12-29",
           "open": 4221.0,
           "high": 4228.0,
-          "low": 4171.0,
-          "close": 4176.5
+          "low": 4167.0,
+          "close": 4187.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4210.0,
+          "high": 4246.0,
+          "low": 4175.0,
+          "close": 4185.8999
         }
       ]
     },
     {
       "ticker": "LTM.NS",
-      "avg_range_pct": 2.996349772283361,
+      "avg_range_pct": 2.9855259559091367,
       "tier": "medium",
-      "last_close": 4074.300048828125,
-      "last_change_pct": -0.9409178500334305,
+      "last_close": 4099.2998046875,
+      "last_change_pct": 0.81402424654709,
       "trades": 10,
       "win_rate": 50.0,
       "total_return_pct": 2.340167492935535,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3753.416,
-          "high": 3768.1295,
-          "low": 3654.1005,
-          "close": 3664.5391
-        },
         {
           "date": "2026-06-30",
           "open": 3681.2405,
@@ -52745,28 +52738,28 @@
           "date": "2026-12-29",
           "open": 4090.0,
           "high": 4130.0,
-          "low": 4068.8,
-          "close": 4074.3
+          "low": 4065.3,
+          "close": 4066.2
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4080.0,
+          "high": 4148.0,
+          "low": 4080.0,
+          "close": 4099.2998
         }
       ]
     },
     {
       "ticker": "M&M.NS",
-      "avg_range_pct": 2.1765166766010218,
+      "avg_range_pct": 2.177053114094495,
       "tier": "low",
-      "last_close": 3429.10009765625,
-      "last_change_pct": -0.6633807167946119,
+      "last_close": 3417.89990234375,
+      "last_change_pct": -1.1367594985301213,
       "trades": 8,
       "win_rate": 12.5,
       "total_return_pct": -6.99502099960549,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3110.7326,
-          "high": 3141.3116,
-          "low": 3053.4344,
-          "close": 3060.8564
-        },
         {
           "date": "2026-06-30",
           "open": 3072.7317,
@@ -53640,27 +53633,27 @@
           "open": 3452.0,
           "high": 3482.5,
           "low": 3425.5,
-          "close": 3429.1001
+          "close": 3457.2
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3455.3,
+          "high": 3514.8999,
+          "low": 3414.0,
+          "close": 3417.8999
         }
       ]
     },
     {
       "ticker": "MARUTI.NS",
-      "avg_range_pct": 2.0487683793196156,
+      "avg_range_pct": 2.044708071274483,
       "tier": "low",
-      "last_close": 12947.0,
-      "last_change_pct": -1.543726235741445,
+      "last_close": 13026.0,
+      "last_change_pct": 0.4859986114325388,
       "trades": 18,
       "win_rate": 22.22222222222222,
       "total_return_pct": -9.825540862562518,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 13603.3802,
-          "high": 13702.3859,
-          "low": 13238.0493,
-          "close": 13278.6416
-        },
         {
           "date": "2026-06-30",
           "open": 13607.3413,
@@ -54533,28 +54526,28 @@
           "date": "2026-12-29",
           "open": 13201.0,
           "high": 13263.0,
-          "low": 12936.0,
-          "close": 12947.0
+          "low": 12881.0,
+          "close": 12963.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 12982.0,
+          "high": 13262.0,
+          "low": 12928.0,
+          "close": 13026.0
         }
       ]
     },
     {
       "ticker": "MAXHEALTH.NS",
-      "avg_range_pct": 2.7187553311694894,
+      "avg_range_pct": 2.711857931826298,
       "tier": "medium",
-      "last_close": 1105.0,
-      "last_change_pct": -1.3745112529889738,
+      "last_close": 1109.4000244140625,
+      "last_change_pct": 0.04508972756711748,
       "trades": 7,
       "win_rate": 14.285714285714285,
-      "total_return_pct": -6.114961765652374,
+      "total_return_pct": -5.32756105116546,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1123.0043,
-          "high": 1156.9439,
-          "low": 1115.4676,
-          "close": 1147.8601
-        },
         {
           "date": "2026-06-30",
           "open": 1146.9617,
@@ -55427,28 +55420,28 @@
           "date": "2026-12-29",
           "open": 1114.4,
           "high": 1117.3,
-          "low": 1101.6,
-          "close": 1105.0
+          "low": 1100.3,
+          "close": 1108.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1109.1,
+          "high": 1119.4,
+          "low": 1090.2,
+          "close": 1109.4
         }
       ]
     },
     {
       "ticker": "MAZDOCK.NS",
-      "avg_range_pct": 2.7048768824834486,
+      "avg_range_pct": 2.7184053444029157,
       "tier": "medium",
-      "last_close": 1848.5,
-      "last_change_pct": -1.0174029451137885,
-      "trades": 9,
-      "win_rate": 22.22222222222222,
-      "total_return_pct": -5.846116613772265,
+      "last_close": 1817.0,
+      "last_change_pct": -1.9692473698408417,
+      "trades": 10,
+      "win_rate": 20.0,
+      "total_return_pct": -7.357438103327016,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 2453.4735,
-          "high": 2506.2257,
-          "low": 2425.1068,
-          "close": 2435.3586
-        },
         {
           "date": "2026-06-30",
           "open": 2447.5015,
@@ -55479,10 +55472,10 @@
         },
         {
           "date": "2026-07-06",
-          "open": 2531.7059,
-          "high": 2570.3243,
-          "low": 2523.146,
-          "close": 2561.864
+          "open": 2531.7061,
+          "high": 2570.3245,
+          "low": 2523.1463,
+          "close": 2561.8643
         },
         {
           "date": "2026-07-07",
@@ -55500,17 +55493,17 @@
         },
         {
           "date": "2026-07-09",
-          "open": 2428.5906,
-          "high": 2432.5719,
-          "low": 2358.8182,
-          "close": 2361.7048
+          "open": 2428.5903,
+          "high": 2432.5716,
+          "low": 2358.818,
+          "close": 2361.7046
         },
         {
           "date": "2026-07-10",
-          "open": 2373.8475,
-          "high": 2422.4193,
-          "low": 2362.0032,
-          "close": 2408.7834
+          "open": 2373.8477,
+          "high": 2422.4196,
+          "low": 2362.0035,
+          "close": 2408.7837
         },
         {
           "date": "2026-07-13",
@@ -55542,10 +55535,10 @@
         },
         {
           "date": "2026-07-17",
-          "open": 2343.9879,
-          "high": 2356.9271,
-          "low": 2322.3894,
-          "close": 2331.845
+          "open": 2343.9881,
+          "high": 2356.9273,
+          "low": 2322.3896,
+          "close": 2331.8452
         },
         {
           "date": "2026-07-20",
@@ -55577,17 +55570,17 @@
         },
         {
           "date": "2026-07-24",
-          "open": 2265.2578,
-          "high": 2301.0894,
-          "low": 2261.3761,
-          "close": 2283.0742
+          "open": 2265.2575,
+          "high": 2301.0892,
+          "low": 2261.3759,
+          "close": 2283.074
         },
         {
           "date": "2026-07-27",
-          "open": 2288.2496,
-          "high": 2325.2756,
-          "low": 2288.2496,
-          "close": 2319.4033
+          "open": 2288.2499,
+          "high": 2325.2759,
+          "low": 2288.2499,
+          "close": 2319.4036
         },
         {
           "date": "2026-07-28",
@@ -55612,10 +55605,10 @@
         },
         {
           "date": "2026-07-31",
-          "open": 2334.0346,
-          "high": 2390.5691,
-          "low": 2317.9104,
-          "close": 2370.6626
+          "open": 2334.0349,
+          "high": 2390.5693,
+          "low": 2317.9107,
+          "close": 2370.6628
         },
         {
           "date": "2026-08-03",
@@ -55626,10 +55619,10 @@
         },
         {
           "date": "2026-08-04",
-          "open": 2378.8242,
-          "high": 2400.7213,
-          "low": 2369.07,
-          "close": 2377.8289
+          "open": 2378.8244,
+          "high": 2400.7216,
+          "low": 2369.0702,
+          "close": 2377.8291
         },
         {
           "date": "2026-08-05",
@@ -55654,10 +55647,10 @@
         },
         {
           "date": "2026-08-10",
-          "open": 2507.2208,
-          "high": 2569.9263,
-          "low": 2475.3705,
-          "close": 2562.959
+          "open": 2507.2211,
+          "high": 2569.9265,
+          "low": 2475.3707,
+          "close": 2562.9592
         },
         {
           "date": "2026-08-11",
@@ -55668,31 +55661,31 @@
         },
         {
           "date": "2026-08-12",
-          "open": 2542.0575,
-          "high": 2557.8831,
-          "low": 2474.2759,
-          "close": 2540.0669
+          "open": 2542.0573,
+          "high": 2557.8829,
+          "low": 2474.2756,
+          "close": 2540.0667
         },
         {
           "date": "2026-08-13",
-          "open": 2537.6782,
-          "high": 2571.8176,
-          "low": 2534.6922,
-          "close": 2558.978
+          "open": 2537.6779,
+          "high": 2571.8174,
+          "low": 2534.692,
+          "close": 2558.9778
         },
         {
           "date": "2026-08-14",
-          "open": 2558.9781,
-          "high": 2591.5252,
-          "low": 2542.0576,
-          "close": 2567.936
+          "open": 2558.9779,
+          "high": 2591.5249,
+          "low": 2542.0574,
+          "close": 2567.9358
         },
         {
           "date": "2026-08-17",
-          "open": 2582.766,
-          "high": 2607.251,
-          "low": 2539.0713,
-          "close": 2557.6838
+          "open": 2582.7662,
+          "high": 2607.2513,
+          "low": 2539.0716,
+          "close": 2557.6841
         },
         {
           "date": "2026-08-18",
@@ -55703,10 +55696,10 @@
         },
         {
           "date": "2026-08-19",
-          "open": 2574.9032,
-          "high": 2592.3214,
-          "low": 2526.1324,
-          "close": 2551.8118
+          "open": 2574.903,
+          "high": 2592.3212,
+          "low": 2526.1321,
+          "close": 2551.8115
         },
         {
           "date": "2026-08-20",
@@ -56322,27 +56315,27 @@
           "open": 1861.0,
           "high": 1866.9,
           "low": 1827.1,
-          "close": 1848.5
+          "close": 1853.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1862.7,
+          "high": 1900.9,
+          "low": 1809.3,
+          "close": 1817.0
         }
       ]
     },
     {
       "ticker": "MOTHERSON.NS",
-      "avg_range_pct": 2.8439665913482677,
+      "avg_range_pct": 2.8297290178115304,
       "tier": "medium",
-      "last_close": 166.33999633789062,
-      "last_change_pct": 0.13243512350691294,
+      "last_close": 165.1199951171875,
+      "last_change_pct": -0.8288317614489489,
       "trades": 22,
       "win_rate": 31.818181818181817,
       "total_return_pct": -15.523031562908983,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 151.4467,
-          "high": 153.7328,
-          "low": 147.4637,
-          "close": 150.2987
-        },
         {
           "date": "2026-06-30",
           "open": 148.6815,
@@ -57216,27 +57209,27 @@
           "open": 165.69,
           "high": 170.4,
           "low": 165.34,
-          "close": 166.34
+          "close": 166.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 167.0,
+          "high": 168.0,
+          "low": 164.07,
+          "close": 165.12
         }
       ]
     },
     {
       "ticker": "MUTHOOTFIN.NS",
-      "avg_range_pct": 2.5631816342240605,
+      "avg_range_pct": 2.5761135157354142,
       "tier": "medium",
-      "last_close": 2461.0,
-      "last_change_pct": 0.26481971888368305,
+      "last_close": 2407.5,
+      "last_change_pct": -3.328778734119438,
       "trades": 8,
       "win_rate": 50.0,
       "total_return_pct": 6.458664651521549,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3026.0,
-          "high": 3050.0,
-          "low": 2968.5,
-          "close": 3021.2
-        },
         {
           "date": "2026-06-30",
           "open": 3015.2,
@@ -58108,29 +58101,29 @@
         {
           "date": "2026-12-29",
           "open": 2456.0,
-          "high": 2472.3,
+          "high": 2492.7,
           "low": 2442.2,
-          "close": 2461.0
+          "close": 2490.3999
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2460.0,
+          "high": 2486.3999,
+          "low": 2401.6001,
+          "close": 2407.5
         }
       ]
     },
     {
       "ticker": "NESTLEIND.NS",
-      "avg_range_pct": 2.257204587536984,
+      "avg_range_pct": 2.241575304349814,
       "tier": "low",
-      "last_close": 1282.800048828125,
-      "last_change_pct": -0.819543481200993,
+      "last_close": 1284.4000244140625,
+      "last_change_pct": -0.3491349146374415,
       "trades": 16,
       "win_rate": 25.0,
-      "total_return_pct": -7.536025355922042,
+      "total_return_pct": -7.412322282183325,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1417.1875,
-          "high": 1421.6659,
-          "low": 1374.8908,
-          "close": 1380.6631
-        },
         {
           "date": "2026-06-30",
           "open": 1380.6631,
@@ -59004,27 +58997,27 @@
           "open": 1293.4,
           "high": 1293.9,
           "low": 1277.1,
-          "close": 1282.8
+          "close": 1288.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1288.9,
+          "high": 1300.6,
+          "low": 1282.3,
+          "close": 1284.4
         }
       ]
     },
     {
       "ticker": "NTPC.NS",
-      "avg_range_pct": 1.8785666691793148,
+      "avg_range_pct": 1.8894149510388383,
       "tier": "low",
-      "last_close": 314.5,
-      "last_change_pct": -1.4106583072100314,
-      "trades": 12,
-      "win_rate": 41.66666666666667,
-      "total_return_pct": 1.0439619287641924,
+      "last_close": 311.6499938964844,
+      "last_change_pct": -1.6876990862825316,
+      "trades": 13,
+      "win_rate": 38.46153846153847,
+      "total_return_pct": -0.6168928394232125,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 344.9394,
-          "high": 350.7211,
-          "low": 344.4985,
-          "close": 348.9572
-        },
         {
           "date": "2026-06-30",
           "open": 347.6343,
@@ -59049,8 +59042,8 @@
         {
           "date": "2026-07-03",
           "open": 351.0641,
-          "high": 352.9259,
-          "low": 348.3202,
+          "high": 352.926,
+          "low": 348.3203,
           "close": 349.3002
         },
         {
@@ -59078,7 +59071,7 @@
           "date": "2026-07-09",
           "open": 341.9996,
           "high": 343.9595,
-          "low": 336.218,
+          "low": 336.2179,
           "close": 336.8059
         },
         {
@@ -59154,8 +59147,8 @@
         {
           "date": "2026-07-24",
           "open": 340.9707,
-          "high": 342.9796,
-          "low": 338.1779,
+          "high": 342.9795,
+          "low": 338.1778,
           "close": 340.2357
         },
         {
@@ -59223,7 +59216,7 @@
         },
         {
           "date": "2026-08-07",
-          "open": 338.0798,
+          "open": 338.0799,
           "high": 340.0397,
           "low": 335.63,
           "close": 335.63
@@ -59239,8 +59232,8 @@
           "date": "2026-08-11",
           "open": 332.7882,
           "high": 333.5721,
-          "low": 329.3094,
-          "close": 331.6613
+          "low": 329.3093,
+          "close": 331.6612
         },
         {
           "date": "2026-08-12",
@@ -59273,13 +59266,13 @@
         {
           "date": "2026-08-18",
           "open": 330.2403,
-          "high": 332.4941,
+          "high": 332.4942,
           "low": 327.2025,
           "close": 330.3383
         },
         {
           "date": "2026-08-19",
-          "open": 329.5543,
+          "open": 329.5544,
           "high": 332.0532,
           "low": 326.9085,
           "close": 329.7993
@@ -59287,8 +59280,8 @@
         {
           "date": "2026-08-20",
           "open": 330.3383,
-          "high": 332.7391,
-          "low": 327.6924,
+          "high": 332.7392,
+          "low": 327.6925,
           "close": 330.7303
         },
         {
@@ -59342,10 +59335,10 @@
         },
         {
           "date": "2026-09-01",
-          "open": 320.8328,
+          "open": 320.8329,
           "high": 321.6658,
           "low": 318.53,
-          "close": 320.9308
+          "close": 320.9309
         },
         {
           "date": "2026-09-02",
@@ -59897,33 +59890,33 @@
           "date": "2026-12-29",
           "open": 317.0,
           "high": 317.95,
-          "low": 314.3,
-          "close": 314.5
+          "low": 314.05,
+          "close": 317.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 316.05,
+          "high": 320.6,
+          "low": 311.0,
+          "close": 311.65
         }
       ]
     },
     {
       "ticker": "ONGC.NS",
-      "avg_range_pct": 1.6491937504203154,
+      "avg_range_pct": 1.638501294210897,
       "tier": "low",
-      "last_close": 214.35000610351562,
-      "last_change_pct": -1.2211953440020162,
-      "trades": 8,
-      "win_rate": 50.0,
-      "total_return_pct": 3.118973167932472,
+      "last_close": 213.6300048828125,
+      "last_change_pct": -1.0972199616608795,
+      "trades": 7,
+      "win_rate": 42.857142857142854,
+      "total_return_pct": -1.2251704128935716,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 225.0695,
-          "high": 228.0993,
-          "low": 220.9336,
-          "close": 225.1176
-        },
         {
           "date": "2026-06-30",
           "open": 225.0214,
           "high": 226.9932,
-          "low": 218.9619,
+          "low": 218.9618,
           "close": 225.9352
         },
         {
@@ -59937,7 +59930,7 @@
           "date": "2026-07-02",
           "open": 225.0695,
           "high": 227.3106,
-          "low": 221.9917,
+          "low": 221.9916,
           "close": 226.9547
         },
         {
@@ -59956,7 +59949,7 @@
         },
         {
           "date": "2026-07-07",
-          "open": 234.736,
+          "open": 234.7359,
           "high": 235.9094,
           "low": 233.4182,
           "close": 234.861
@@ -60005,7 +59998,7 @@
         },
         {
           "date": "2026-07-16",
-          "open": 238.4582,
+          "open": 238.4583,
           "high": 238.4967,
           "low": 236.2364,
           "close": 237.3329
@@ -60061,7 +60054,7 @@
         },
         {
           "date": "2026-07-28",
-          "open": 228.9168,
+          "open": 228.9169,
           "high": 230.8213,
           "low": 227.0797,
           "close": 229.7921
@@ -60173,16 +60166,16 @@
         },
         {
           "date": "2026-08-19",
-          "open": 231.8985,
+          "open": 231.8986,
           "high": 232.9469,
           "low": 228.4552,
-          "close": 228.9168
+          "close": 228.9169
         },
         {
           "date": "2026-08-20",
           "open": 230.1095,
           "high": 230.1095,
-          "low": 224.7232,
+          "low": 224.7233,
           "close": 229.3978
         },
         {
@@ -60236,9 +60229,9 @@
         },
         {
           "date": "2026-09-01",
-          "open": 224.8771,
+          "open": 224.8772,
           "high": 227.5703,
-          "low": 223.6267,
+          "low": 223.6268,
           "close": 227.426
         },
         {
@@ -60792,27 +60785,27 @@
           "open": 216.43,
           "high": 216.45,
           "low": 214.07,
-          "close": 214.35
+          "close": 216.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 215.11,
+          "high": 216.98,
+          "low": 213.04,
+          "close": 213.63
         }
       ]
     },
     {
       "ticker": "PFC.NS",
-      "avg_range_pct": 2.1889187049570538,
+      "avg_range_pct": 2.196017656845706,
       "tier": "low",
-      "last_close": 306.45001220703125,
-      "last_change_pct": -0.7610024866688184,
+      "last_close": 303.25,
+      "last_change_pct": -1.3821138211382114,
       "trades": 10,
       "win_rate": 40.0,
-      "total_return_pct": -1.5419954161098963,
+      "total_return_pct": -1.541995416109899,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 416.3567,
-          "high": 418.6316,
-          "low": 408.7091,
-          "close": 410.8872
-        },
         {
           "date": "2026-06-30",
           "open": 411.8553,
@@ -60851,7 +60844,7 @@
         {
           "date": "2026-07-07",
           "open": 407.6443,
-          "high": 408.9512,
+          "high": 408.9511,
           "low": 398.1574,
           "close": 399.9483
         },
@@ -60864,28 +60857,28 @@
         },
         {
           "date": "2026-07-09",
-          "open": 390.655,
+          "open": 390.6551,
           "high": 393.2688,
-          "low": 386.2504,
+          "low": 386.2505,
           "close": 391.1875
         },
         {
           "date": "2026-07-10",
           "open": 393.3172,
-          "high": 396.7053,
+          "high": 396.7054,
           "low": 391.2843,
           "close": 393.5108
         },
         {
           "date": "2026-07-13",
-          "open": 390.1227,
+          "open": 390.1226,
           "high": 393.0268,
           "low": 387.1701,
-          "close": 392.1556
+          "close": 392.1555
         },
         {
           "date": "2026-07-14",
-          "open": 392.0588,
+          "open": 392.0587,
           "high": 396.8506,
           "low": 387.3637,
           "close": 396.0761
@@ -60907,7 +60900,7 @@
         {
           "date": "2026-07-17",
           "open": 389.1546,
-          "high": 394.5273,
+          "high": 394.5272,
           "low": 386.9765,
           "close": 391.9135
         },
@@ -60927,9 +60920,9 @@
         },
         {
           "date": "2026-07-22",
-          "open": 400.7711,
+          "open": 400.7712,
           "high": 401.0616,
-          "low": 396.0277,
+          "low": 396.0278,
           "close": 399.1255
         },
         {
@@ -60976,17 +60969,17 @@
         },
         {
           "date": "2026-07-31",
-          "open": 413.9977,
+          "open": 413.9976,
           "high": 417.3198,
-          "low": 410.7244,
+          "low": 410.7243,
           "close": 414.6328
         },
         {
           "date": "2026-08-03",
-          "open": 415.7564,
+          "open": 415.7565,
           "high": 419.4206,
           "low": 407.7442,
-          "close": 411.848
+          "close": 411.8481
         },
         {
           "date": "2026-08-04",
@@ -61084,7 +61077,7 @@
           "open": 355.4693,
           "high": 356.593,
           "low": 353.3197,
-          "close": 354.6876
+          "close": 354.6877
         },
         {
           "date": "2026-08-24",
@@ -61105,7 +61098,7 @@
           "open": 358.4006,
           "high": 360.6968,
           "low": 355.0296,
-          "close": 355.7625
+          "close": 355.7624
         },
         {
           "date": "2026-08-27",
@@ -61686,27 +61679,27 @@
           "open": 307.85,
           "high": 309.65,
           "low": 305.4,
-          "close": 306.45
+          "close": 307.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 308.05,
+          "high": 312.4,
+          "low": 302.35,
+          "close": 303.25
         }
       ]
     },
     {
       "ticker": "PIDILITIND.NS",
-      "avg_range_pct": 2.079461970970633,
+      "avg_range_pct": 2.084113946416828,
       "tier": "low",
-      "last_close": 1580.300048828125,
-      "last_change_pct": -0.934046063178735,
+      "last_close": 1585.800048828125,
+      "last_change_pct": -0.6204112707078517,
       "trades": 12,
       "win_rate": 16.666666666666664,
       "total_return_pct": -7.957453887932937,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1586.2779,
-          "high": 1609.1134,
-          "low": 1583.5972,
-          "close": 1588.1643
-        },
         {
           "date": "2026-06-30",
           "open": 1595.5114,
@@ -62580,27 +62573,27 @@
           "open": 1597.0,
           "high": 1599.7,
           "low": 1576.3,
-          "close": 1580.3
+          "close": 1595.7
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1595.7,
+          "high": 1614.0,
+          "low": 1579.0,
+          "close": 1585.8
         }
       ]
     },
     {
       "ticker": "PNB.NS",
-      "avg_range_pct": 2.3854913536061817,
+      "avg_range_pct": 2.382676396170057,
       "tier": "low",
-      "last_close": 140.13999938964844,
-      "last_change_pct": -2.9501348247215216,
-      "trades": 5,
-      "win_rate": 20.0,
-      "total_return_pct": 0.6060567264503969,
+      "last_close": 142.75999450683594,
+      "last_change_pct": 0.4291246124117132,
+      "trades": 6,
+      "win_rate": 33.33333333333333,
+      "total_return_pct": 1.7250470730873748,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 107.55,
-          "high": 108.25,
-          "low": 106.11,
-          "close": 106.96
-        },
         {
           "date": "2026-06-30",
           "open": 107.06,
@@ -63473,28 +63466,28 @@
           "date": "2026-12-29",
           "open": 143.0,
           "high": 143.67,
-          "low": 140.14,
-          "close": 140.14
+          "low": 139.96,
+          "close": 142.15
+        },
+        {
+          "date": "2026-12-30",
+          "open": 141.9,
+          "high": 143.28,
+          "low": 141.06,
+          "close": 142.76
         }
       ]
     },
     {
       "ticker": "POWERGRID.NS",
-      "avg_range_pct": 1.9719846718070633,
+      "avg_range_pct": 1.9806037000428813,
       "tier": "low",
-      "last_close": 266.6000061035156,
-      "last_change_pct": -1.1494274984073605,
-      "trades": 7,
-      "win_rate": 42.857142857142854,
-      "total_return_pct": 1.2753322245428846,
+      "last_close": 266.1499938964844,
+      "last_change_pct": -0.20623107812980235,
+      "trades": 8,
+      "win_rate": 37.5,
+      "total_return_pct": -0.11259276871720081,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 282.3869,
-          "high": 283.0265,
-          "low": 278.9432,
-          "close": 281.649
-        },
         {
           "date": "2026-06-30",
           "open": 282.5837,
@@ -63504,10 +63497,10 @@
         },
         {
           "date": "2026-07-01",
-          "open": 283.1741,
+          "open": 283.174,
           "high": 283.7152,
           "low": 281.0586,
-          "close": 282.9281
+          "close": 282.928
         },
         {
           "date": "2026-07-02",
@@ -63528,7 +63521,7 @@
           "open": 282.5837,
           "high": 283.3217,
           "low": 280.1239,
-          "close": 280.8127
+          "close": 280.8126
         },
         {
           "date": "2026-07-07",
@@ -63554,8 +63547,8 @@
         {
           "date": "2026-07-10",
           "open": 278.5496,
-          "high": 279.2383,
-          "low": 276.8277,
+          "high": 279.2384,
+          "low": 276.8278,
           "close": 278.5496
         },
         {
@@ -63603,9 +63596,9 @@
         {
           "date": "2026-07-21",
           "open": 284.3548,
-          "high": 285.7322,
+          "high": 285.7323,
           "low": 279.8779,
-          "close": 282.0917
+          "close": 282.0918
         },
         {
           "date": "2026-07-22",
@@ -63658,7 +63651,7 @@
         },
         {
           "date": "2026-07-31",
-          "open": 281.6981,
+          "open": 281.6982,
           "high": 282.7805,
           "low": 278.4512,
           "close": 279.6811
@@ -63680,8 +63673,8 @@
         {
           "date": "2026-08-05",
           "open": 279.4351,
-          "high": 280.6158,
-          "low": 276.7293,
+          "high": 280.6159,
+          "low": 276.7294,
           "close": 277.2213
         },
         {
@@ -63693,10 +63686,10 @@
         },
         {
           "date": "2026-08-07",
-          "open": 264.3318,
-          "high": 268.4643,
+          "open": 264.3319,
+          "high": 268.4644,
           "low": 264.0367,
-          "close": 267.2344
+          "close": 267.2345
         },
         {
           "date": "2026-08-10",
@@ -64368,37 +64361,37 @@
           "open": 268.1,
           "high": 268.75,
           "low": 266.0,
-          "close": 266.6
+          "close": 266.7
+        },
+        {
+          "date": "2026-12-30",
+          "open": 267.0,
+          "high": 271.8,
+          "low": 265.05,
+          "close": 266.15
         }
       ]
     },
     {
       "ticker": "RECLTD.NS",
-      "avg_range_pct": 2.2567277541066577,
+      "avg_range_pct": 2.279974736318605,
       "tier": "low",
-      "last_close": 278.8999938964844,
-      "last_change_pct": -0.6943251431913855,
-      "trades": 15,
-      "win_rate": 6.666666666666667,
-      "total_return_pct": -17.953999996264372,
+      "last_close": 274.0,
+      "last_change_pct": -1.9677996422182469,
+      "trades": 14,
+      "win_rate": 7.142857142857142,
+      "total_return_pct": -17.5966641423367,
       "history": [
         {
-          "date": "2026-06-29",
-          "open": 355.5372,
-          "high": 357.8714,
-          "low": 353.057,
-          "close": 354.9536
-        },
-        {
           "date": "2026-06-30",
-          "open": 354.9537,
-          "high": 357.7256,
-          "low": 352.5708,
+          "open": 354.9536,
+          "high": 357.7255,
+          "low": 352.5707,
           "close": 353.8351
         },
         {
           "date": "2026-07-01",
-          "open": 355.0022,
+          "open": 355.0023,
           "high": 360.7893,
           "low": 352.0844,
           "close": 359.9626
@@ -64413,9 +64406,9 @@
         {
           "date": "2026-07-03",
           "open": 361.8105,
-          "high": 362.1509,
+          "high": 362.151,
           "low": 353.8838,
-          "close": 355.1481
+          "close": 355.1482
         },
         {
           "date": "2026-07-06",
@@ -64450,7 +64443,7 @@
           "open": 344.3036,
           "high": 346.881,
           "low": 341.1426,
-          "close": 342.3097
+          "close": 342.3098
         },
         {
           "date": "2026-07-13",
@@ -64468,9 +64461,9 @@
         },
         {
           "date": "2026-07-15",
-          "open": 344.3036,
+          "open": 344.3035,
           "high": 346.6865,
-          "low": 340.9481,
+          "low": 340.948,
           "close": 342.0666
         },
         {
@@ -64489,14 +64482,14 @@
         },
         {
           "date": "2026-07-20",
-          "open": 343.3309,
+          "open": 343.331,
           "high": 354.7105,
-          "low": 342.3583,
-          "close": 353.5433
+          "low": 342.3584,
+          "close": 353.5434
         },
         {
           "date": "2026-07-21",
-          "open": 352.5708,
+          "open": 352.5707,
           "high": 353.9324,
           "low": 347.27,
           "close": 352.1331
@@ -64518,7 +64511,7 @@
         {
           "date": "2026-07-24",
           "open": 345.1789,
-          "high": 354.516,
+          "high": 354.5159,
           "low": 345.1789,
           "close": 351.6954
         },
@@ -64539,8 +64532,8 @@
         {
           "date": "2026-07-29",
           "open": 359.8653,
-          "high": 368.3271,
-          "low": 358.9414,
+          "high": 368.327,
+          "low": 358.9413,
           "close": 363.9989
         },
         {
@@ -64618,7 +64611,7 @@
           "open": 340.283,
           "high": 341.5619,
           "low": 336.4955,
-          "close": 340.8732
+          "close": 340.8733
         },
         {
           "date": "2026-08-14",
@@ -65262,27 +65255,27 @@
           "open": 280.8,
           "high": 281.95,
           "low": 278.25,
-          "close": 278.9
+          "close": 279.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 279.5,
+          "high": 284.3,
+          "low": 272.55,
+          "close": 274.0
         }
       ]
     },
     {
       "ticker": "RELIANCE.NS",
-      "avg_range_pct": 1.8096215964616,
+      "avg_range_pct": 1.8142898031693033,
       "tier": "low",
-      "last_close": 1218.4000244140625,
-      "last_change_pct": -0.9752925684242085,
+      "last_close": 1206.4000244140625,
+      "last_change_pct": -1.1957391962274775,
       "trades": 16,
-      "win_rate": 25.0,
-      "total_return_pct": -7.763940867584291,
+      "win_rate": 18.75,
+      "total_return_pct": -8.827358613065638,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1308.0,
-          "high": 1313.7,
-          "low": 1292.6,
-          "close": 1301.0
-        },
         {
           "date": "2026-06-30",
           "open": 1306.9,
@@ -66156,27 +66149,27 @@
           "open": 1231.0,
           "high": 1231.0,
           "low": 1212.8,
-          "close": 1218.4
+          "close": 1221.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1223.0,
+          "high": 1231.9,
+          "low": 1205.2,
+          "close": 1206.4
         }
       ]
     },
     {
       "ticker": "SBILIFE.NS",
-      "avg_range_pct": 2.175458995953084,
+      "avg_range_pct": 2.1828389927936294,
       "tier": "low",
-      "last_close": 1719.699951171875,
-      "last_change_pct": -0.8532746513764775,
+      "last_close": 1717.9000244140625,
+      "last_change_pct": -0.38271821315961146,
       "trades": 18,
-      "win_rate": 5.555555555555555,
-      "total_return_pct": -19.00384915749645,
+      "win_rate": 11.11111111111111,
+      "total_return_pct": -18.10677570210177,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1759.6,
-          "high": 1772.7,
-          "low": 1736.9,
-          "close": 1755.4
-        },
         {
           "date": "2026-06-30",
           "open": 1747.5,
@@ -67049,28 +67042,28 @@
           "date": "2026-12-29",
           "open": 1739.0,
           "high": 1744.3,
-          "low": 1714.9,
-          "close": 1719.7
+          "low": 1712.6,
+          "close": 1724.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1723.9,
+          "high": 1764.4,
+          "low": 1715.6,
+          "close": 1717.9
         }
       ]
     },
     {
       "ticker": "SBIN.NS",
-      "avg_range_pct": 1.9010230097633973,
+      "avg_range_pct": 1.9048360431182705,
       "tier": "low",
-      "last_close": 1079.5999755859375,
-      "last_change_pct": -2.0148912922811637,
+      "last_close": 1078.9000244140625,
+      "last_change_pct": -0.5713714230365843,
       "trades": 12,
       "win_rate": 41.66666666666667,
-      "total_return_pct": -0.2665522609724229,
+      "total_return_pct": -0.3309926221710989,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1044.45,
-          "high": 1046.4,
-          "low": 1030.85,
-          "close": 1036.1
-        },
         {
           "date": "2026-06-30",
           "open": 1040.0,
@@ -67943,28 +67936,28 @@
           "date": "2026-12-29",
           "open": 1102.4,
           "high": 1102.4,
-          "low": 1078.6,
-          "close": 1079.6
+          "low": 1078.0,
+          "close": 1085.1
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1088.4,
+          "high": 1092.7,
+          "low": 1071.8,
+          "close": 1078.9
         }
       ]
     },
     {
       "ticker": "SHREECEM.NS",
-      "avg_range_pct": 2.249295323832178,
+      "avg_range_pct": 2.2492558491248906,
       "tier": "low",
-      "last_close": 22125.0,
-      "last_change_pct": -0.7847533632286996,
+      "last_close": 22070.0,
+      "last_change_pct": -1.2085944494180842,
       "trades": 17,
       "win_rate": 17.647058823529413,
-      "total_return_pct": -13.965395364718557,
+      "total_return_pct": -14.212032136019007,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 25797.9439,
-          "high": 25892.6976,
-          "low": 24975.0828,
-          "close": 25079.8105
-        },
         {
           "date": "2026-06-30",
           "open": 25214.4593,
@@ -68836,29 +68829,29 @@
         {
           "date": "2026-12-29",
           "open": 22300.0,
-          "high": 22300.0,
+          "high": 22360.0,
           "low": 22000.0,
-          "close": 22125.0
+          "close": 22340.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 22335.0,
+          "high": 22800.0,
+          "low": 22050.0,
+          "close": 22070.0
         }
       ]
     },
     {
       "ticker": "SHRIRAMFIN.NS",
-      "avg_range_pct": 2.691852790035658,
+      "avg_range_pct": 2.7052297511262173,
       "tier": "medium",
-      "last_close": 850.2000122070312,
-      "last_change_pct": -1.3689080966321054,
+      "last_close": 828.5499877929688,
+      "last_change_pct": -2.820782134838877,
       "trades": 8,
       "win_rate": 25.0,
       "total_return_pct": -6.858580248639547,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1023.067,
-          "high": 1041.2701,
-          "low": 1015.9634,
-          "close": 1018.8246
-        },
         {
           "date": "2026-06-30",
           "open": 1018.8247,
@@ -68875,10 +68868,10 @@
         },
         {
           "date": "2026-07-02",
-          "open": 1037.9157,
-          "high": 1056.6613,
-          "low": 1034.1665,
-          "close": 1052.4188
+          "open": 1037.9156,
+          "high": 1056.6612,
+          "low": 1034.1664,
+          "close": 1052.4187
         },
         {
           "date": "2026-07-03",
@@ -69731,28 +69724,28 @@
           "date": "2026-12-29",
           "open": 862.3,
           "high": 865.0,
-          "low": 849.05,
-          "close": 850.2
+          "low": 846.9,
+          "close": 852.6
+        },
+        {
+          "date": "2026-12-30",
+          "open": 855.0,
+          "high": 859.0,
+          "low": 826.5,
+          "close": 828.55
         }
       ]
     },
     {
       "ticker": "SIEMENS.NS",
-      "avg_range_pct": 2.736493214410042,
+      "avg_range_pct": 2.7332485609108006,
       "tier": "medium",
-      "last_close": 3774.199951171875,
-      "last_change_pct": -0.24316623696521725,
-      "trades": 17,
-      "win_rate": 52.94117647058824,
-      "total_return_pct": 5.343061150394826,
+      "last_close": 3719.5,
+      "last_change_pct": -1.8860458981798995,
+      "trades": 16,
+      "win_rate": 50.0,
+      "total_return_pct": 0.4781931827168704,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3632.1515,
-          "high": 3650.4615,
-          "low": 3543.6864,
-          "close": 3555.6277
-        },
         {
           "date": "2026-06-30",
           "open": 3582.7942,
@@ -70626,27 +70619,27 @@
           "open": 3786.8,
           "high": 3800.0,
           "low": 3751.8999,
-          "close": 3774.2
+          "close": 3791.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3786.8,
+          "high": 3803.8999,
+          "low": 3707.2,
+          "close": 3719.5
         }
       ]
     },
     {
       "ticker": "SOLARINDS.NS",
-      "avg_range_pct": 3.0202771450489285,
+      "avg_range_pct": 3.009931466241003,
       "tier": "medium",
-      "last_close": 19825.0,
-      "last_change_pct": 0.7367886178861789,
-      "trades": 23,
-      "win_rate": 43.47826086956522,
-      "total_return_pct": 7.416820488828696,
+      "last_close": 19770.0,
+      "last_change_pct": -0.5533199195171026,
+      "trades": 19,
+      "win_rate": 47.368421052631575,
+      "total_return_pct": 6.722162179174415,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 17418.7081,
-          "high": 17890.4294,
-          "low": 17263.7997,
-          "close": 17787.4902
-        },
         {
           "date": "2026-06-30",
           "open": 17859.4468,
@@ -71518,29 +71511,29 @@
         {
           "date": "2026-12-29",
           "open": 19625.0,
-          "high": 19850.0,
+          "high": 19880.0,
           "low": 19460.0,
-          "close": 19825.0
+          "close": 19880.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 19935.0,
+          "high": 19975.0,
+          "low": 19565.0,
+          "close": 19770.0
         }
       ]
     },
     {
       "ticker": "SUNPHARMA.NS",
-      "avg_range_pct": 1.8797644280156784,
+      "avg_range_pct": 1.87591583615967,
       "tier": "low",
-      "last_close": 2154.800048828125,
-      "last_change_pct": 0.26989524560842254,
+      "last_close": 2162.5,
+      "last_change_pct": -0.2306805074971165,
       "trades": 9,
       "win_rate": 33.33333333333333,
       "total_return_pct": -4.080323541280451,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1871.8942,
-          "high": 1892.141,
-          "low": 1851.0488,
-          "close": 1869.8994
-        },
         {
           "date": "2026-06-30",
           "open": 1880.0727,
@@ -72414,27 +72407,27 @@
           "open": 2154.3999,
           "high": 2177.0,
           "low": 2149.1001,
-          "close": 2154.8
+          "close": 2167.5
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2173.0,
+          "high": 2173.0,
+          "low": 2135.8,
+          "close": 2162.5
         }
       ]
     },
     {
       "ticker": "TATACAP.NS",
-      "avg_range_pct": 2.4687804782953315,
+      "avg_range_pct": 2.435738962681224,
       "tier": "low",
-      "last_close": 344.79998779296875,
-      "last_change_pct": 1.1588621442633982,
+      "last_close": 341.3500061035156,
+      "last_change_pct": -0.48104778323159625,
       "trades": 15,
       "win_rate": 40.0,
       "total_return_pct": -3.5033565730903113,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 359.3998,
-          "high": 373.3765,
-          "low": 352.2118,
-          "close": 368.4846
-        },
         {
           "date": "2026-06-30",
           "open": 372.1286,
@@ -73308,27 +73301,27 @@
           "open": 339.0,
           "high": 346.6,
           "low": 337.95,
-          "close": 344.8
+          "close": 343.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 343.0,
+          "high": 343.65,
+          "low": 338.3,
+          "close": 341.35
         }
       ]
     },
     {
       "ticker": "TATACONSUM.NS",
-      "avg_range_pct": 2.1083957612940694,
+      "avg_range_pct": 2.1123879066383657,
       "tier": "low",
-      "last_close": 1088.199951171875,
-      "last_change_pct": -3.253920347388132,
+      "last_close": 1074.699951171875,
+      "last_change_pct": -1.9255426826102948,
       "trades": 16,
       "win_rate": 12.5,
       "total_return_pct": -12.90471156406752,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1142.6,
-          "high": 1142.7,
-          "low": 1102.0,
-          "close": 1112.8
-        },
         {
           "date": "2026-06-30",
           "open": 1089.0,
@@ -74202,27 +74195,27 @@
           "open": 1105.0,
           "high": 1105.0,
           "low": 1063.0,
-          "close": 1088.2
+          "close": 1095.8
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1090.3,
+          "high": 1117.3,
+          "low": 1072.3,
+          "close": 1074.7
         }
       ]
     },
     {
       "ticker": "TATAPOWER.NS",
-      "avg_range_pct": 1.9624110711465386,
+      "avg_range_pct": 1.9684613492556948,
       "tier": "low",
-      "last_close": 314.20001220703125,
-      "last_change_pct": -1.1016681981488885,
-      "trades": 13,
-      "win_rate": 23.076923076923077,
-      "total_return_pct": -0.474956201609131,
+      "last_close": 316.79998779296875,
+      "last_change_pct": 0.20559668164890102,
+      "trades": 12,
+      "win_rate": 25.0,
+      "total_return_pct": 0.7325232621825897,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 388.95,
-          "high": 390.3,
-          "low": 385.1,
-          "close": 386.5
-        },
         {
           "date": "2026-06-30",
           "open": 387.55,
@@ -75096,27 +75089,27 @@
           "open": 315.1,
           "high": 317.4,
           "low": 313.75,
-          "close": 314.2
+          "close": 316.15
+        },
+        {
+          "date": "2026-12-30",
+          "open": 315.55,
+          "high": 322.2,
+          "low": 315.5,
+          "close": 316.8
         }
       ]
     },
     {
       "ticker": "TATASTEEL.NS",
-      "avg_range_pct": 2.2056448439421166,
+      "avg_range_pct": 2.229779734453947,
       "tier": "low",
-      "last_close": 157.58999633789062,
-      "last_change_pct": -0.6117565815076869,
+      "last_close": 153.5,
+      "last_change_pct": -2.8173453841220293,
       "trades": 12,
       "win_rate": 33.33333333333333,
-      "total_return_pct": -1.58652151868401,
+      "total_return_pct": -2.08475139904263,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 188.73,
-          "high": 191.27,
-          "low": 188.6,
-          "close": 189.57
-        },
         {
           "date": "2026-06-30",
           "open": 189.5,
@@ -75989,28 +75982,28 @@
           "date": "2026-12-29",
           "open": 158.95,
           "high": 159.06,
-          "low": 157.05,
-          "close": 157.59
+          "low": 156.85,
+          "close": 157.95
+        },
+        {
+          "date": "2026-12-30",
+          "open": 157.95,
+          "high": 159.98,
+          "low": 153.34,
+          "close": 153.5
         }
       ]
     },
     {
       "ticker": "TCS.NS",
-      "avg_range_pct": 2.625803921159534,
+      "avg_range_pct": 2.626915701402279,
       "tier": "medium",
-      "last_close": 2455.300048828125,
-      "last_change_pct": -1.4885192974344859,
+      "last_close": 2499.199951171875,
+      "last_change_pct": 1.1535192683547915,
       "trades": 11,
       "win_rate": 27.27272727272727,
-      "total_return_pct": -2.5580198120232365,
+      "total_return_pct": -2.640670271599515,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 2067.6117,
-          "high": 2082.451,
-          "low": 2048.8153,
-          "close": 2075.427
-        },
         {
           "date": "2026-06-30",
           "open": 2067.6116,
@@ -76027,10 +76020,10 @@
         },
         {
           "date": "2026-07-02",
-          "open": 1986.49,
-          "high": 2054.6518,
-          "low": 1981.0489,
-          "close": 2045.9463
+          "open": 1986.4901,
+          "high": 2054.652,
+          "low": 1981.049,
+          "close": 2045.9464
         },
         {
           "date": "2026-07-03",
@@ -76048,10 +76041,10 @@
         },
         {
           "date": "2026-07-07",
-          "open": 2028.0402,
-          "high": 2099.9614,
-          "low": 2027.0509,
-          "close": 2073.6465
+          "open": 2028.04,
+          "high": 2099.9612,
+          "low": 2027.0507,
+          "close": 2073.6462
         },
         {
           "date": "2026-07-08",
@@ -76069,17 +76062,17 @@
         },
         {
           "date": "2026-07-10",
-          "open": 2082.6488,
-          "high": 2110.4479,
-          "low": 2042.4839,
-          "close": 2046.8367
+          "open": 2082.6486,
+          "high": 2110.4477,
+          "low": 2042.4837,
+          "close": 2046.8364
         },
         {
           "date": "2026-07-13",
-          "open": 2052.7722,
-          "high": 2181.2806,
-          "low": 2042.9783,
-          "close": 2158.1313
+          "open": 2052.7724,
+          "high": 2181.2808,
+          "low": 2042.9786,
+          "close": 2158.1316
         },
         {
           "date": "2026-07-14",
@@ -76883,28 +76876,28 @@
           "date": "2026-12-29",
           "open": 2475.0,
           "high": 2496.0,
-          "low": 2452.1001,
-          "close": 2455.3
+          "low": 2444.8999,
+          "close": 2470.7
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2483.1001,
+          "high": 2512.0,
+          "low": 2475.0,
+          "close": 2499.2
         }
       ]
     },
     {
       "ticker": "TECHM.NS",
-      "avg_range_pct": 2.6038868472708123,
+      "avg_range_pct": 2.6024518770968883,
       "tier": "medium",
-      "last_close": 892.2999877929688,
-      "last_change_pct": -1.3160831954664691,
+      "last_close": 908.2999877929688,
+      "last_change_pct": 0.3313818668344072,
       "trades": 9,
       "win_rate": 33.33333333333333,
       "total_return_pct": 2.279382216944444,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 695.8631,
-          "high": 702.7266,
-          "low": 690.4981,
-          "close": 693.0115
-        },
         {
           "date": "2026-06-30",
           "open": 695.0415,
@@ -77778,27 +77771,27 @@
           "open": 903.15,
           "high": 905.95,
           "low": 891.25,
-          "close": 892.3
+          "close": 905.3
+        },
+        {
+          "date": "2026-12-30",
+          "open": 905.9,
+          "high": 916.0,
+          "low": 901.4,
+          "close": 908.3
         }
       ]
     },
     {
       "ticker": "TITAN.NS",
-      "avg_range_pct": 1.9847159227119358,
+      "avg_range_pct": 1.9904945859802263,
       "tier": "low",
-      "last_close": 4747.89990234375,
-      "last_change_pct": -0.9182161751433771,
+      "last_close": 4766.2998046875,
+      "last_change_pct": -0.11945086572715843,
       "trades": 7,
       "win_rate": 14.285714285714285,
       "total_return_pct": -3.988613702747744,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 4270.9857,
-          "high": 4302.1832,
-          "low": 4252.646,
-          "close": 4263.2114
-        },
         {
           "date": "2026-06-30",
           "open": 4263.5099,
@@ -78672,27 +78665,27 @@
           "open": 4771.0,
           "high": 4785.0,
           "low": 4743.0,
-          "close": 4747.8999
+          "close": 4772.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4762.0,
+          "high": 4819.0,
+          "low": 4728.7002,
+          "close": 4766.2998
         }
       ]
     },
     {
       "ticker": "TMCV.NS",
-      "avg_range_pct": 3.0832025029377133,
+      "avg_range_pct": 3.098952732335626,
       "tier": "medium",
-      "last_close": 392.0,
-      "last_change_pct": -0.7469330588309655,
+      "last_close": 382.20001220703125,
+      "last_change_pct": -2.66139866341322,
       "trades": 4,
       "win_rate": 25.0,
       "total_return_pct": -0.7662896189684156,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 431.9,
-          "high": 432.9,
-          "low": 420.5,
-          "close": 423.1
-        },
         {
           "date": "2026-06-30",
           "open": 426.95,
@@ -79566,27 +79559,27 @@
           "open": 394.95,
           "high": 398.8,
           "low": 390.25,
-          "close": 392.0
+          "close": 392.65
+        },
+        {
+          "date": "2026-12-30",
+          "open": 394.1,
+          "high": 398.25,
+          "low": 379.45,
+          "close": 382.2
         }
       ]
     },
     {
       "ticker": "TMPV.NS",
-      "avg_range_pct": 2.371751976205977,
+      "avg_range_pct": 2.374352200551335,
       "tier": "low",
-      "last_close": 245.6999969482422,
-      "last_change_pct": -1.5625036297699457,
+      "last_close": 242.5,
+      "last_change_pct": -1.9409636039321894,
       "trades": 18,
       "win_rate": 33.33333333333333,
-      "total_return_pct": -13.158944578383492,
+      "total_return_pct": -11.784413298663754,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 350.0,
-          "high": 354.45,
-          "low": 343.4,
-          "close": 345.05
-        },
         {
           "date": "2026-06-30",
           "open": 348.0,
@@ -80460,27 +80453,27 @@
           "open": 248.05,
           "high": 250.65,
           "low": 244.45,
-          "close": 245.7
+          "close": 247.3
+        },
+        {
+          "date": "2026-12-30",
+          "open": 247.1,
+          "high": 250.6,
+          "low": 242.0,
+          "close": 242.5
         }
       ]
     },
     {
       "ticker": "TORNTPHARM.NS",
-      "avg_range_pct": 2.2766478238568006,
+      "avg_range_pct": 2.2457391734433014,
       "tier": "low",
-      "last_close": 5081.0,
-      "last_change_pct": -1.9111969111969112,
-      "trades": 13,
-      "win_rate": 23.076923076923077,
-      "total_return_pct": -5.623924867202579,
+      "last_close": 5118.0,
+      "last_change_pct": -0.6213592233009709,
+      "trades": 14,
+      "win_rate": 28.57142857142857,
+      "total_return_pct": -3.761099413868437,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 4516.2002,
-          "high": 4742.8999,
-          "low": 4506.1001,
-          "close": 4657.6001
-        },
         {
           "date": "2026-06-30",
           "open": 4668.8999,
@@ -81354,27 +81347,27 @@
           "open": 5170.0,
           "high": 5194.5,
           "low": 5075.0,
-          "close": 5081.0
+          "close": 5150.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5128.5,
+          "high": 5130.0,
+          "low": 5067.5,
+          "close": 5118.0
         }
       ]
     },
     {
       "ticker": "TRENT.NS",
-      "avg_range_pct": 2.3068874524341667,
+      "avg_range_pct": 2.3067898628173773,
       "tier": "low",
-      "last_close": 3251.60009765625,
-      "last_change_pct": 1.2644066538850827,
+      "last_close": 3314.10009765625,
+      "last_change_pct": 1.5349294625076593,
       "trades": 17,
       "win_rate": 29.411764705882355,
       "total_return_pct": -8.259703156626365,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3225.3,
-          "high": 3312.0,
-          "low": 3225.3,
-          "close": 3258.3
-        },
         {
           "date": "2026-06-30",
           "open": 3275.0,
@@ -82246,29 +82239,29 @@
         {
           "date": "2026-12-29",
           "open": 3211.0,
-          "high": 3263.0,
+          "high": 3264.0,
           "low": 3201.5,
-          "close": 3251.6001
+          "close": 3264.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3275.0,
+          "high": 3362.0,
+          "low": 3275.0,
+          "close": 3314.1001
         }
       ]
     },
     {
       "ticker": "TVSMOTOR.NS",
-      "avg_range_pct": 2.500296893132158,
-      "tier": "medium",
-      "last_close": 4284.10009765625,
-      "last_change_pct": 0.8023552389705881,
+      "avg_range_pct": 2.482827510496887,
+      "tier": "low",
+      "last_close": 4341.0,
+      "last_change_pct": 0.7753714733622271,
       "trades": 13,
-      "win_rate": 23.076923076923077,
-      "total_return_pct": -8.389051205382998,
+      "win_rate": 30.76923076923077,
+      "total_return_pct": -13.632725824746206,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 3542.3999,
-          "high": 3578.0,
-          "low": 3436.6001,
-          "close": 3456.8
-        },
         {
           "date": "2026-06-30",
           "open": 3490.1001,
@@ -83142,27 +83135,27 @@
           "open": 4245.0,
           "high": 4357.7002,
           "low": 4234.0,
-          "close": 4284.1001
+          "close": 4307.6001
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4308.0,
+          "high": 4349.0,
+          "low": 4266.2998,
+          "close": 4341.0
         }
       ]
     },
     {
       "ticker": "ULTRACEMCO.NS",
-      "avg_range_pct": 1.8957994132130884,
+      "avg_range_pct": 1.9018295392964828,
       "tier": "low",
-      "last_close": 11710.0,
-      "last_change_pct": -0.9557641884462488,
-      "trades": 13,
-      "win_rate": 23.076923076923077,
-      "total_return_pct": -7.18020248393354,
+      "last_close": 11644.0,
+      "last_change_pct": -0.6060606060606061,
+      "trades": 14,
+      "win_rate": 21.428571428571427,
+      "total_return_pct": -8.067953230839217,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 11227.8218,
-          "high": 11308.1815,
-          "low": 11086.7023,
-          "close": 11109.2422
-        },
         {
           "date": "2026-06-30",
           "open": 11090.6221,
@@ -84035,28 +84028,28 @@
           "date": "2026-12-29",
           "open": 11775.0,
           "high": 11797.0,
-          "low": 11666.0,
-          "close": 11710.0
+          "low": 11611.0,
+          "close": 11715.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 11716.0,
+          "high": 11870.0,
+          "low": 11604.0,
+          "close": 11644.0
         }
       ]
     },
     {
       "ticker": "UNIONBANK.NS",
-      "avg_range_pct": 2.754904933171692,
+      "avg_range_pct": 2.7583318319536563,
       "tier": "medium",
-      "last_close": 193.75999450683594,
-      "last_change_pct": -1.5947178704836424,
+      "last_close": 197.8800048828125,
+      "last_change_pct": 0.9437362215149939,
       "trades": 11,
       "win_rate": 45.45454545454545,
       "total_return_pct": 5.776179678056642,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 169.9814,
-          "high": 170.8555,
-          "low": 167.1937,
-          "close": 169.554
-        },
         {
           "date": "2026-06-30",
           "open": 169.9814,
@@ -84929,28 +84922,28 @@
           "date": "2026-12-29",
           "open": 197.59,
           "high": 198.11,
-          "low": 193.39,
-          "close": 193.76
+          "low": 192.98,
+          "close": 196.03
+        },
+        {
+          "date": "2026-12-30",
+          "open": 195.5,
+          "high": 200.27,
+          "low": 195.5,
+          "close": 197.88
         }
       ]
     },
     {
       "ticker": "UNITDSPR.NS",
-      "avg_range_pct": 2.3243328377970918,
+      "avg_range_pct": 2.313179345731499,
       "tier": "low",
-      "last_close": 1308.0999755859375,
-      "last_change_pct": -1.8090359157225504,
-      "trades": 17,
-      "win_rate": 29.411764705882355,
-      "total_return_pct": -3.9463548542432085,
+      "last_close": 1324.9000244140625,
+      "last_change_pct": 0.7528535676093155,
+      "trades": 16,
+      "win_rate": 25.0,
+      "total_return_pct": -5.890970874687819,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1364.4922,
-          "high": 1364.4922,
-          "low": 1324.7978,
-          "close": 1331.2482
-        },
         {
           "date": "2026-06-30",
           "open": 1337.9963,
@@ -85823,41 +85816,41 @@
           "date": "2026-12-29",
           "open": 1330.6,
           "high": 1330.6,
-          "low": 1306.8,
-          "close": 1308.1
+          "low": 1305.2,
+          "close": 1315.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1315.0,
+          "high": 1334.4,
+          "low": 1315.0,
+          "close": 1324.9
         }
       ]
     },
     {
       "ticker": "VBL.NS",
-      "avg_range_pct": 2.5122130636466613,
+      "avg_range_pct": 2.527042087163162,
       "tier": "medium",
-      "last_close": 416.0,
-      "last_change_pct": -1.5966883500887048,
+      "last_close": 408.8999938964844,
+      "last_change_pct": -2.1419198459492255,
       "trades": 11,
       "win_rate": 63.63636363636363,
       "total_return_pct": 8.58639107617525,
       "history": [
         {
-          "date": "2026-06-29",
-          "open": 506.4846,
-          "high": 507.6819,
-          "low": 501.1968,
-          "close": 502.9428
-        },
-        {
           "date": "2026-06-30",
-          "open": 505.2375,
+          "open": 505.2374,
           "high": 509.1285,
-          "low": 501.5959,
+          "low": 501.5958,
           "close": 506.3848
         },
         {
           "date": "2026-07-01",
           "open": 507.8315,
-          "high": 522.5976,
-          "low": 506.4348,
-          "close": 514.5162
+          "high": 522.5975,
+          "low": 506.4347,
+          "close": 514.5161
         },
         {
           "date": "2026-07-02",
@@ -85869,9 +85862,9 @@
         {
           "date": "2026-07-03",
           "open": 516.312,
-          "high": 521.2008,
+          "high": 521.2007,
           "low": 511.5729,
-          "close": 514.6159
+          "close": 514.6158
         },
         {
           "date": "2026-07-06",
@@ -85903,16 +85896,16 @@
         },
         {
           "date": "2026-07-10",
-          "open": 484.3855,
+          "open": 484.3854,
           "high": 486.8797,
           "low": 474.7077,
-          "close": 477.0025
+          "close": 477.0024
         },
         {
           "date": "2026-07-13",
           "open": 476.1544,
           "high": 477.6011,
-          "low": 463.4835,
+          "low": 463.4836,
           "close": 468.0231
         },
         {
@@ -85988,9 +85981,9 @@
         {
           "date": "2026-07-28",
           "open": 463.6332,
-          "high": 468.9211,
+          "high": 468.921,
           "low": 422.0289,
-          "close": 429.0129
+          "close": 429.0128
         },
         {
           "date": "2026-07-29",
@@ -86003,8 +85996,8 @@
           "date": "2026-07-30",
           "open": 447.1711,
           "high": 454.1051,
-          "low": 445.5748,
-          "close": 450.3139
+          "low": 445.5747,
+          "close": 450.3138
         },
         {
           "date": "2026-07-31",
@@ -86718,27 +86711,27 @@
           "open": 422.0,
           "high": 422.65,
           "low": 414.05,
-          "close": 416.0
+          "close": 417.85
+        },
+        {
+          "date": "2026-12-30",
+          "open": 417.2,
+          "high": 421.0,
+          "low": 408.05,
+          "close": 408.9
         }
       ]
     },
     {
       "ticker": "VEDL.NS",
-      "avg_range_pct": 2.53609555264683,
+      "avg_range_pct": 2.521696743689408,
       "tier": "medium",
-      "last_close": 223.38999938964844,
-      "last_change_pct": 0.4451463670564931,
-      "trades": 12,
-      "win_rate": 33.33333333333333,
-      "total_return_pct": -3.9241996194310564,
+      "last_close": 217.61000061035156,
+      "last_change_pct": -2.4170400850441425,
+      "trades": 11,
+      "win_rate": 36.36363636363637,
+      "total_return_pct": -3.3535840208778263,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 265.223,
-          "high": 281.7933,
-          "low": 265.223,
-          "close": 278.9989
-        },
         {
           "date": "2026-06-30",
           "open": 278.3616,
@@ -87612,27 +87605,27 @@
           "open": 222.8,
           "high": 225.32,
           "low": 221.62,
-          "close": 223.39
+          "close": 223.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 222.0,
+          "high": 226.17,
+          "low": 217.2,
+          "close": 217.61
         }
       ]
     },
     {
       "ticker": "WIPRO.NS",
-      "avg_range_pct": 2.19224576720703,
+      "avg_range_pct": 2.1939923881562353,
       "tier": "low",
-      "last_close": 182.08999633789062,
-      "last_change_pct": -0.6275972062860147,
+      "last_close": 182.75,
+      "last_change_pct": -0.23473779505074768,
       "trades": 11,
       "win_rate": 18.181818181818183,
-      "total_return_pct": -8.021734119947169,
+      "total_return_pct": -7.661548766135881,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 174.2895,
-          "high": 174.6948,
-          "low": 172.6285,
-          "close": 173.4985
-        },
         {
           "date": "2026-06-30",
           "open": 173.0239,
@@ -88506,27 +88499,27 @@
           "open": 182.6,
           "high": 183.3,
           "low": 181.42,
-          "close": 182.09
+          "close": 183.18
+        },
+        {
+          "date": "2026-12-30",
+          "open": 183.7,
+          "high": 185.12,
+          "low": 182.53,
+          "close": 182.75
         }
       ]
     },
     {
       "ticker": "ZYDUSLIFE.NS",
-      "avg_range_pct": 2.524733946522488,
+      "avg_range_pct": 2.522127398230609,
       "tier": "medium",
-      "last_close": 1303.199951171875,
-      "last_change_pct": 0.19220420495500187,
-      "trades": 19,
-      "win_rate": 42.10526315789473,
-      "total_return_pct": -0.7477829132207019,
+      "last_close": 1298.300048828125,
+      "last_change_pct": -0.7339991900556984,
+      "trades": 18,
+      "win_rate": 38.88888888888889,
+      "total_return_pct": -1.642055749345879,
       "history": [
-        {
-          "date": "2026-06-29",
-          "open": 1103.7081,
-          "high": 1124.2897,
-          "low": 1098.0133,
-          "close": 1120.2933
-        },
         {
           "date": "2026-06-30",
           "open": 1121.1924,
@@ -89400,7 +89393,14 @@
           "open": 1301.1,
           "high": 1311.4,
           "low": 1280.0,
-          "close": 1303.2
+          "close": 1307.9
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1306.5,
+          "high": 1319.8,
+          "low": 1293.5,
+          "close": 1298.3
         }
       ]
     }

@@ -1,6 +1,59 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30T13:10:44.178Z",
+      "author": "claude",
+      "summary": "NVDA holds the Featured Setup spot but its backtested edge eased from yesterday's +23.93% to +22.48% (13 trades), while the watch list narrowed to five tickers within 1.5% of their trigger level, four of them high-tier breakout setups.",
+      "featured": {
+        "ticker": "NVDA",
+        "tier": "medium",
+        "trades": 13,
+        "win_rate": 69.23076923076923,
+        "total_return_pct": 22.484675464717
+      },
+      "runner_up": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 10,
+        "win_rate": 80.0,
+        "total_return_pct": 21.33902958971188
+      },
+      "watch_highlights": [
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": -0.96,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "INTC",
+          "tier": "high",
+          "distance_pct": 1.21,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "high",
+          "distance_pct": 1.22,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 1.35,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "AMD",
+          "tier": "high",
+          "distance_pct": 1.43,
+          "desc": "close above today's high"
+        }
+      ],
+      "notes": "NVDA (medium tier) leads the Featured Setup ranking with a backtested total return of +22.48% across 13 trades and a 69.23% win rate, slightly below yesterday's +23.93%/76.92% on the same 13-trade count; INFY (medium tier, 10 trades, 80% win rate, +21.34%) is unchanged as runner-up. Five tickers sit within 1.5% of their trigger level, down from six yesterday: GOOGL (-0.96%, medium tier, pulling back toward its 20-day average) and four high-tier names each needing only a close above today's high \u2014 INTC (+1.21%), PLTR (+1.22%), CRM (+1.35%), and AMD (+1.43%). This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-29",
       "generated_at": "2026-12-29T13:10:53.000Z",
       "author": "claude",

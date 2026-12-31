@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "date": "2026-12-31",
+      "generated_at": "2026-12-31T13:11:21.755Z",
+      "author": "claude",
+      "summary": "INFY retakes the Featured Setup spot as NVDA's backtested edge collapsed from +22.48% to +11.73% (12 trades), while the watch list narrowed to just three tickers within 1.5% of their trigger level.",
+      "featured": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 13,
+        "win_rate": 69.23076923076923,
+        "total_return_pct": 21.21351298710468
+      },
+      "runner_up": {
+        "ticker": "ORCL",
+        "tier": "high",
+        "trades": 33,
+        "win_rate": 39.39393939393939,
+        "total_return_pct": 14.115995405899994
+      },
+      "watch_highlights": [
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": 0.01,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.76,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "NVDA",
+          "tier": "medium",
+          "distance_pct": -0.84,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "INFY (medium tier) leads the Featured Setup ranking with a backtested total return of +21.21% across 13 trades and a 69.23% win rate, essentially unchanged from yesterday's +21.34%; ORCL (high tier, 33 trades, 39.39% win rate, +14.12%) steps in as runner-up, while NVDA fell out of the top two after its edge dropped sharply to +11.73% on 12 trades (from +22.48% on 13). Only three tickers sit within 1.5% of their trigger level today, down from five yesterday: GOOGL is essentially right at its 20-day average (+0.01%, medium tier), TSLA needs just a close above today's high (+0.76%, high tier), and NVDA itself is pulling back toward its 20-day average from the other side (-0.84%, medium tier). This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-30",
       "generated_at": "2026-12-30T13:10:44.178Z",
       "author": "claude",

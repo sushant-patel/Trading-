@@ -1,6 +1,59 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T13:11:31.468Z",
+      "author": "claude",
+      "summary": "INFY holds the Featured Setup spot for a second straight day with ORCL as runner-up, while the watch list widens to five tickers within 1.5% of their trigger level (up from three), including NVDA and GOOGL sitting almost exactly at their 20-day averages.",
+      "featured": {
+        "ticker": "INFY",
+        "tier": "medium",
+        "trades": 13,
+        "win_rate": 69.23076923076923,
+        "total_return_pct": 21.21351298710468
+      },
+      "runner_up": {
+        "ticker": "ORCL",
+        "tier": "high",
+        "trades": 33,
+        "win_rate": 39.39393939393939,
+        "total_return_pct": 14.115995405899994
+      },
+      "watch_highlights": [
+        {
+          "ticker": "NVDA",
+          "tier": "medium",
+          "distance_pct": 0.02,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "GOOGL",
+          "tier": "medium",
+          "distance_pct": 0.32,
+          "desc": "pull back to ~20-day average, then close above it"
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "high",
+          "distance_pct": 0.64,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "CRM",
+          "tier": "high",
+          "distance_pct": 0.76,
+          "desc": "close above today's high"
+        },
+        {
+          "ticker": "NFLX",
+          "tier": "medium",
+          "distance_pct": -1.36,
+          "desc": "pull back to ~20-day average, then close above it"
+        }
+      ],
+      "notes": "INFY (medium tier) remains the top Featured Setup with an unchanged backtested total return of +21.21% across 13 trades and a 69.23% win rate; ORCL (high tier, 33 trades, 39.39% win rate, +14.12%) stays runner-up. Five tickers now sit within 1.5% of their trigger level: NVDA (+0.02%) and GOOGL (+0.32%) are essentially right at their 20-day medium-tier average, TSLA (+0.64%) and CRM (+0.76%) are fractions away from closing above today's high (both high tier), and NFLX (medium tier) sits -1.36% below its 20-day average. Notably, none of today's watch highlights fall in the low tier. This is a readout of the backtest and trigger levels only, not investment advice."
+    },
+    {
       "date": "2026-12-31",
       "generated_at": "2026-12-31T13:11:21.755Z",
       "author": "claude",
